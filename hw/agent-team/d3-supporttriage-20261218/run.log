@@ -1,0 +1,18 @@
+▶ run d3-supporttriage-20261218 · run directory /workspace/.agent-team/d3-supporttriage-20261218
+· บัญชีที่อนุญาต: cyolo1
+· ตรวจความพร้อมด้วยการเรียกจริง: cyolo1
+· แผน: D3→cyolo1
+▶ D3 → cyolo1 (gpt-6.3-astra/xhigh)
+✔ D3 ← cyolo1 247.2s in=1459762 out=9556 
+
+## สรุป run d3-supporttriage-20261218
+run directory: /workspace/.agent-team/d3-supporttriage-20261218
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| D3 | cyolo1 | gpt-6.3-astra/xhigh | 247.2 | 1459762 | 9556 | ok |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | session 2% · week 12% (ข้อมูล 2026-12-18 10:07) |
