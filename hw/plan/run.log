@@ -1,0 +1,64 @@
+▶ run supporttriage-20261218-132153 · run directory /workspace/.agent-team/supporttriage-20261218-132153
+· บัญชีที่อนุญาต: cyolo1, yolo1, yolo2
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: cyolo1=พร้อม@13:21:42, yolo1=พร้อม@13:21:38, yolo2=พร้อม@13:21:38
+· แผน: B01→cyolo1, B02→cyolo1, B03→cyolo1, B04→yolo/cyolo, B05→cyolo1, B09→yolo1, B10→cyolo1, B06→yolo/cyolo, B07→yolo1, B11→yolo1, B08→yolo1, B12→cyolo1
+▶ B01 → cyolo1 (gpt-6.3-astra/medium)
+▶ B02 → cyolo1 (gpt-6.3-astra/low)
+✔ B02 ← cyolo1 66.3s in=125163 out=556 
+✔ B01 ← cyolo1 212.0s in=422061 out=3369 
+▶ B03 → cyolo1 (gpt-6.3-astra/medium)
+▶ B09 → yolo1 (opus/xhigh)
+▶ B05 → cyolo1 (gpt-6.3-astra/high)
+▶ B10 → cyolo1 (gpt-6.3-astra/high)
+▶ B04#w1 → yolo1 (opus/high)
+✔ B03 ← cyolo1 135.4s in=375656 out=4130 
+✔ B10 ← cyolo1 229.9s in=1044622 out=7169 
+✔ B05 ← cyolo1 242.6s in=894060 out=6579 
+✔ B04#w1 ← yolo1 265.5s in=42 out=29780 
+▶ B04#r1 → cyolo1 (gpt-6.3-astra/high)
+✔ B04#r1 ← cyolo1 37.7s in=263801 out=752 
+✔ B04 APPROVED ในรอบ 1
+▶ B07 → yolo1 (opus/high)
+▶ B06#w1 → yolo1 (opus/xhigh)
+✔ B07 ← yolo1 647.6s in=92 out=51156 
+▶ B08 → yolo1 (opus/high)
+⏸ yolo1 หยุดรับงานใหม่: โควตา 80% ≥ เกณฑ์ 80%
+↪ ย้ายงาน B11: yolo1 → None (บัญชี yolo1 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80%)
+✔ B06#w1 ← yolo1 735.6s in=88 out=75589 
+▶ B06#r1 → cyolo1 (gpt-6.3-astra/xhigh)
+✔ B06#r1 ← cyolo1 150.5s in=879877 out=3760 
+✘ B06: ไม่มีบัญชีที่พร้อมสำหรับ yolo (kind=None)
+⛔ B12 ถูกบล็อกเพราะ B06
+✔ B08 ← yolo1 427.3s in=76 out=40836 
+✘ B09 ← yolo1 1500.6s in=156 out=683 (timeout: timeout after 1500s)
+✘ B09: timeout after 1500s
+⛔ B11 ถูกบล็อกเพราะ B09
+
+## สรุป run supporttriage-20261218-132153
+run directory: /workspace/.agent-team/supporttriage-20261218-132153
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | cyolo1 | gpt-6.3-astra/medium | 212.0 | 422061 | 3369 | ok |
+| B02 | cyolo1 | gpt-6.3-astra/low | 66.3 | 125163 | 556 | ok (PNG ตรวจ signature แล้ว: /workspace/plans/supporttriage/app/web/public/logo.png) |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 135.5 | 375656 | 4130 | ok |
+| B04 | cyolo1,yolo1 | gpt-6.3-astra/high,opus/high | 303.2 | 263843 | 30532 | ok (APPROVED รอบ 1 โดย cyolo1) |
+| B05 | cyolo1 | gpt-6.3-astra/high | 242.6 | 894060 | 6579 | ok |
+| B09 | yolo1 | opus/xhigh | 1500.6 | 156 | 683 | failed: timeout after 1500s |
+| B10 | cyolo1 | gpt-6.3-astra/high | 229.9 | 1044622 | 7169 | ok |
+| B06 | cyolo1,yolo1 | gpt-6.3-astra/xhigh,opus/xhigh | 886.1 | 879965 | 79349 | failed: ไม่มีบัญชีที่พร้อมสำหรับ yolo (kind=None) |
+| B07 | yolo1 | opus/high | 647.6 | 92 | 51156 | ok |
+| B11 | - | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B09 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B08 | yolo1 | opus/high | 427.3 | 76 | 40836 | ok |
+| B12 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B06 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+การย้ายงานลูกทีม:
+| งาน | จาก | ไป | เหตุผล | เวลา |
+|---|---|---|---|---|
+| B11 | yolo1 |  | บัญชี yolo1 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80% | 13:42:49 |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | session 2% · week 12% (ข้อมูล 2026-12-18 10:07) |
+| yolo1 | session 89% · week 76% (ข้อมูล 2026-12-18 13:48) |

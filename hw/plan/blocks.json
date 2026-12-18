@@ -28,21 +28,26 @@
       "id": "B03",
       "title": "PostgreSQL schema, migration และ seed บัญชีทดสอบ",
       "size": "M",
-      "depends_on": ["B01"],
+      "depends_on": [
+        "B01"
+      ],
       "skill": "cyolo",
       "difficulty": 2,
       "output": "web/db/schema.sql",
       "done": "web/db/schema.sql, web/db/migrate.ts, web/db/seed.ts และ web/lib/db.ts ครบทุกตารางตาม ER ใน DESIGN.md · seed หน่วยงาน U1 (ทีมอีเมล) / U2 (ทีมแชต) และ 4 บัญชี (staff1, staff2, reviewer1, admin1 รหัส Hw-test-pass แบบ hash) แบบ idempotent",
-      "detail": "อ้างอิง ER ใน /workspace/cwn34b/hw/docs/DESIGN.md และ /workspace/cwn34b/ref/app/web/ · ตาราง items เก็บ text, line_no, L, status, original_status, seq, attempts, urgent, unit, submitted_at, submit_date Asia/Bangkok, category, intent, conf_pct, reply_len, reply_text, ttft_ms, x_upstream, x_request_id, raw jsonb · overrides (append-only) · dispatcher_state · upstream_stats · ดัชนีของ Outbox"
+      "detail": "อ้างอิง ER ใน /workspace/cwn34b/hw/docs/DESIGN.md และ /workspace/cwn34b/ref/app/web/ · ตาราง items เก็บ text, line_no, L, status, original_status, seq, attempts, urgent, unit, submitted_at, submit_date Asia/Bangkok, category, intent, conf_pct, reply_len, reply_text, ttft_ms, x_upstream, x_request_id, raw jsonb · overrides (append-only) · dispatcher_state · upstream_stats · ดัชนีของ Outbox",
+      "timeout": 900
     },
     {
       "id": "B04",
       "title": "กติกา R1-R4, G1-G12, การคิด conf_pct จาก logprobs, BUG_MODE=1 และ unit tests",
       "size": "M",
-      "depends_on": ["B01"],
+      "depends_on": [
+        "B01"
+      ],
       "skill": "review",
       "worker": "yolo",
-      "max_rounds": 2,
+      "max_rounds": 3,
       "difficulty": 3,
       "output": "web/lib/rules.ts",
       "done": "web/lib/rules.ts เป็นที่เดียวของกติกา R1-R4 + G7 (หมวดเรื่องเงิน CANCEL/REFUND/PAYMENT, 75, 60, reply_len 20, L 5, หมวดนอก 11 หมวด), แยกบรรทัดและตรวจ G1-G3 (code point หลัง trim, ส่วนนำ [[...]] ไม่นับในโหมด mock), Retry-After ของ G6, G8, G9 ปัดครึ่งขึ้นด้วยจำนวนเต็ม, G10 (< 60.0), CSV G11, BUG_MODE=1 ตาม BUGS-SECRET.md และ web/lib/parse.ts (แปลง JSON คำตอบ + conf_pct = floor(exp(ผลรวม logprob ของ token ที่ประกอบเป็นค่า category) × 100)) พร้อม web/tests/rules.test.ts ที่ตรวจทุกค่าขอบใน TEST-DATA.md ผ่านครบ",
@@ -52,92 +57,123 @@
       "id": "B05",
       "title": "Mock AI แบบสตรีม (OpenAI-compatible) และ NGINX โหมดจำลอง",
       "size": "M",
-      "depends_on": ["B01"],
+      "depends_on": [
+        "B01"
+      ],
       "skill": "cyolo",
       "difficulty": 3,
       "output": "nginx/nginx.conf",
       "done": "nginx/nginx.conf ใช้ least_conn + max_fails=1 fail_timeout=30s + proxy_buffering off + proxy_next_upstream error timeout non_idempotent + client_max_body_size 32m + log_format hw ลงท้าย hw-34b-cy2t4i + X-Request-Id/X-Upstream และ mock-ai/server.py ตอบ POST /v1/chat/completions (Bearer key) แบบ SSE: อ่านส่วนนำ [[CATEGORY:conf:reply_len]] (ค่าตั้งต้น ORDER/90/120) ส่ง JSON category/intent/reply โดย reply = 'x' × reply_len เป็น chunk ละ 10 ตัว ห่าง 100 ms พร้อม logprobs ของ token category ที่ floor(exp(sum)×100) = conf พอดี และ usage · poison → 500 เสมอ · fail2 → 500 เมื่อ X-Attempt ≤ 2",
-      "detail": "อ้างอิง API contract และส่วน mock ใน /workspace/cwn34b/hw/docs/DESIGN.md · intent = เจตนาแรกของหมวดตามไฟล์โจทย์ · จบสตรีมด้วย data: [DONE] · หน่วงก่อน chunk แรกตาม MOCK_DELAY_MS · access_log ไปที่ logs/nginx_access.log"
+      "detail": "อ้างอิง API contract และส่วน mock ใน /workspace/cwn34b/hw/docs/DESIGN.md · intent = เจตนาแรกของหมวดตามไฟล์โจทย์ · จบสตรีมด้วย data: [DONE] · หน่วงก่อน chunk แรกตาม MOCK_DELAY_MS · access_log ไปที่ logs/nginx_access.log",
+      "timeout": 900
     },
     {
       "id": "B06",
       "title": "Outbox Dispatcher แบบสตรีม (G4 4:1, G5 ลองซ้ำ, TTFT) และ SSE relay",
       "size": "L",
-      "depends_on": ["B03", "B04", "B05"],
+      "depends_on": [
+        "B03",
+        "B04",
+        "B05"
+      ],
       "skill": "review",
       "worker": "yolo",
-      "max_rounds": 2,
+      "max_rounds": 3,
       "difficulty": 4,
       "output": "web/dispatcher/index.ts",
       "done": "web/dispatcher/index.ts หยิบงานตาม G4 ด้วย FOR UPDATE SKIP LOCKED กำหนด data-seq ครั้งแรกเท่านั้น ส่งพร้อมกันหลายรายการให้ชุด 30 ข้อความเสร็จภายใน 60 วินาที เรียก stream:true temperature 0 max_tokens 256 logprobs top_logprobs 1 วัด ttft_ms ถึง chunk แรกที่มีข้อความ ส่ง chunk ต่อไปยัง web/lib/stream-bus.ts ให้ SSE ส่งถึงเบราว์เซอร์ ลองซ้ำตาม G5 ไม่เกิน 3 ครั้ง (non-200, timeout 60 s, สตรีมขาด, JSON แปลงไม่ได้) พร้อม X-Attempt บันทึก X-Request-Id/X-Upstream อัปเดต upstream_stats และ pause/resume จาก dispatcher_state",
-      "detail": "อ้างอิงส่วน Outbox/Dispatcher และ SSE ใน /workspace/cwn34b/hw/docs/DESIGN.md และ /workspace/cwn34b/ref/app/web/ · เรียก NGINX ที่ AI_BASE_URL พร้อม Authorization: Bearer AI_API_KEY (ไม่ส่งถึงเบราว์เซอร์) · system prompt เดียวกับ ai/prompt.md · เริ่มเป็น background loop ใน web container (instrumentation.ts) · ทำงานเหมือนกันทั้ง AI_MODE=mock และ gpu"
+      "detail": "อ้างอิงส่วน Outbox/Dispatcher และ SSE ใน /workspace/cwn34b/hw/docs/DESIGN.md และ /workspace/cwn34b/ref/app/web/ · เรียก NGINX ที่ AI_BASE_URL พร้อม Authorization: Bearer AI_API_KEY (ไม่ส่งถึงเบราว์เซอร์) · system prompt เดียวกับ ai/prompt.md · เริ่มเป็น background loop ใน web container (instrumentation.ts) · ทำงานเหมือนกันทั้ง AI_MODE=mock และ gpu",
+      "timeout": 900
     },
     {
       "id": "B07",
       "title": "Next.js API routes (auth, submit, results, SSE stream, override, report, telemetry, test API)",
       "size": "L",
-      "depends_on": ["B03", "B04"],
+      "depends_on": [
+        "B03",
+        "B04"
+      ],
       "skill": "yolo",
       "difficulty": 3,
       "output": "web/app/api/submit/route.ts",
       "done": "ครบ /api/health ({\"status\":\"ok\"}), /api/auth/login|logout|me, /api/submit (ข้อความ 1 บรรทัดต่อรายการ · ตรวจ G1-G3 ทั้งชุด · G6 ใต้ pg_advisory_xact_lock ตอบ 429 + Retry-After), /api/results, /api/items/[id], /api/items/[id]/stream (text/event-stream), /api/results/[id]/override (G8), /api/report และ /api/report/csv (G9-G11), /api/telemetry, /api/test/reset และ /api/test/dispatcher (X-Test-Key) · RBAC ตาม G12 ทุก route",
-      "detail": "อ้างอิง /workspace/cwn34b/hw/docs/DESIGN.md และ REQUIREMENTS.md · คำขอที่ถูกปฏิเสธไม่บันทึกรายการใด · /api/test/reset ล้างรายการแต่คงบัญชี ตั้ง next_seq=0 เปิด Dispatcher · admin1 ไม่เห็นข้อความลูกค้า"
+      "detail": "อ้างอิง /workspace/cwn34b/hw/docs/DESIGN.md และ REQUIREMENTS.md · คำขอที่ถูกปฏิเสธไม่บันทึกรายการใด · /api/test/reset ล้างรายการแต่คงบัญชี ตั้ง next_seq=0 เปิด Dispatcher · admin1 ไม่เห็นข้อความลูกค้า",
+      "timeout": 1200
     },
     {
       "id": "B08",
       "title": "หน้าเว็บทุกเส้นทาง พร้อม data-testid, หน้ารายละเอียดสตรีม และ build-stamp",
       "size": "L",
-      "depends_on": ["B02", "B07"],
+      "depends_on": [
+        "B02",
+        "B07"
+      ],
       "skill": "yolo",
       "difficulty": 3,
       "output": "web/app/results/page.tsx",
       "done": "ครบ /login, /submit (submit-text + submit-urgent), /results (หน้าเดียว ≥ 300 แถว ใหม่อยู่บน + กล่องแก้ผล + ลิงก์รายละเอียด), /items/[id] (reply-draft ยาวขึ้นระหว่างสตรีมผ่าน EventSource และ data-ttft-ms เป็นจำนวนเต็ม), /report (ค่าเริ่มต้นวันนี้ Asia/Bangkok + CSV), /telemetry และ build-stamp ทุกหน้า · data-testid และ data-* ตรงส่วนที่ 4 ของข้อกำหนดเว็บใน DESIGN.md ทุกตัว · ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือได้ 403",
-      "detail": "อ้างอิงส่วนที่ 4 ใน /workspace/cwn34b/hw/docs/DESIGN.md · result-row มี data-item (ลำดับบรรทัดเริ่ม 1) data-unit data-urgent data-status data-original-status data-seq data-attempts data-upstream data-request-id · report-row และ upstream-row ตาม DESIGN.md · หน้า /results รีเฟรชเองทุก 2 วินาที · ใช้ /logo.png"
+      "detail": "อ้างอิงส่วนที่ 4 ใน /workspace/cwn34b/hw/docs/DESIGN.md · result-row มี data-item (ลำดับบรรทัดเริ่ม 1) data-unit data-urgent data-status data-original-status data-seq data-attempts data-upstream data-request-id · report-row และ upstream-row ตาม DESIGN.md · หน้า /results รีเฟรชเองทุก 2 วินาที · ใช้ /logo.png",
+      "timeout": 1200
     },
     {
       "id": "B09",
       "title": "แบ่งข้อมูล เทรน QLoRA (≤ 60 นาที) และวัด validation",
       "size": "L",
-      "depends_on": ["B01"],
+      "depends_on": [
+        "B01"
+      ],
       "skill": "yolo",
       "difficulty": 4,
       "output": "ai/train/train.py",
       "done": "มี ai/prompt.md (system prompt 11 หมวด + 27 เจตนา + รูปแบบ JSON), ai/train/prepare_data.py (Bitext split train · i mod 10: 0-7 กองเทรน, 8 กอง validation, 9 ห้ามใช้ · sorted(random.Random(200011650).sample(..., 8000)) และ 800 · reply = response ตัด 300 ตัวอักษร · split.json, DATA-CARD.md พร้อมสัญญาอนุญาต), ai/train/train.py (QLoRA 4-bit · seed 200011650 · transformers 5 ใช้ warmup_steps · หยุดก่อน 55 นาที · train-log.csv ทุก optimizer step และ val-log.csv ทุก epoch ด้วย tag hw-34b-cy2t4i · curves.png · train-config.json · model-card.json · adapter/) และ ai/train/eval_val.py (val_predictions.jsonl ของ baseline และ trained ผ่าน NGINX + macro_f1_category / acc_intent / json_valid_pct ตามสูตรของโจทย์)",
-      "detail": "อ้างอิง /workspace/cwn34b/spec/PROBLEM.md หัวข้อ 2, 3, 4, 6, 10 และ /workspace/cwn34b/spec/README.md (รูปแบบของไฟล์ผล · ค่าที่ได้จาก nonce · ข้อควรระวังบนเครื่องที่เช่า) และ /workspace/cwn34b/ref/lab3 · ห้ามโหลดหรืออ่านแถว i mod 10 = 9 ในทุกขั้น · ไฟล์ผลเขียนลง ~/hw/results/train/ ขณะรัน · ไม่ตั้ง HF_HUB_OFFLINE=1 ตอนเทรน · ซ้อมได้ด้วย --dry-run (ข้อมูล 32 แถว 5 step)"
+      "detail": "อ้างอิง /workspace/cwn34b/spec/PROBLEM.md หัวข้อ 2, 3, 4, 6, 10 และ /workspace/cwn34b/spec/README.md (รูปแบบของไฟล์ผล · ค่าที่ได้จาก nonce · ข้อควรระวังบนเครื่องที่เช่า) และ /workspace/cwn34b/ref/lab3 · ห้ามโหลดหรืออ่านแถว i mod 10 = 9 ในทุกขั้น · ไฟล์ผลเขียนลง ~/hw/results/train/ ขณะรัน · ไม่ตั้ง HF_HUB_OFFLINE=1 ตอนเทรน · ซ้อมได้ด้วย --dry-run (ข้อมูล 32 แถว 5 step)",
+      "timeout": 1500
     },
     {
       "id": "B10",
       "title": "GPU serving: vLLM 2 replica + LoRA, NGINX c1/c2/c3 และ cluster.sh",
       "size": "M",
-      "depends_on": ["B01"],
+      "depends_on": [
+        "B01"
+      ],
       "skill": "cyolo",
       "difficulty": 3,
       "output": "ai/serve/cluster.sh",
       "done": "มี ai/serve/cluster.sh (start c1|c2|c3 · stop · kill-gpu1 · เปิด vllm serve Qwen/Qwen3-4B-Instruct-2507 --enable-lora --lora-modules trained=<adapter> บน 8001 (CUDA_VISIBLE_DEVICES=0) และ 8002 (=1) · c1 --max-num-seqs 1 · c2/c3 --max-num-seqs 256 --gpu-memory-utilization 0.90 · เรียก Baseline ด้วยชื่อโมเดลฐาน และ trained ด้วยชื่อ LoRA · ตรวจและฆ่า VLLM::EngineCore ที่ค้าง), ai/serve/nginx.conf (c3: 8001+8002 least_conn + proxy_buffering off + proxy_next_upstream error timeout non_idempotent + client_max_body_size 32m + log_format hw ลงท้าย hw-34b-cy2t4i ลง /root/hw/results/serving/ · include ไฟล์ key แยก), nginx_c1.conf และ nginx_c2.conf",
-      "detail": "อ้างอิง /workspace/cwn34b/ref/lb/ (nginx.conf, node_receipt.sh), /workspace/cwn34b/ref/lab7 และ API contract ใน /workspace/cwn34b/hw/docs/DESIGN.md · upstream เป็น 127.0.0.1 เท่านั้น · NGINX ตรวจ Bearer key ก่อนส่งต่อ"
+      "detail": "อ้างอิง /workspace/cwn34b/ref/lb/ (nginx.conf, node_receipt.sh), /workspace/cwn34b/ref/lab7 และ API contract ใน /workspace/cwn34b/hw/docs/DESIGN.md · upstream เป็น 127.0.0.1 เท่านั้น · NGINX ตรวจ Bearer key ก่อนส่งต่อ",
+      "timeout": 900
     },
     {
       "id": "B11",
       "title": "สคริปต์วัดชุดลับ, loadgen แบบสตรีม, failover และ Live Training Dashboard",
       "size": "M",
-      "depends_on": ["B09", "B10"],
+      "depends_on": [
+        "B09",
+        "B10"
+      ],
       "skill": "yolo",
       "difficulty": 4,
       "output": "ai/loadgen/loadgen.py",
       "done": "มี ai/eval/eval_hidden.py (ยิงผ่าน http://127.0.0.1:8080 ตาม ORDER จาก nonce cy2t4i7na6m0 · พร้อมกัน 4 · 1 คำขอต่อรายการ ห้ามส่งซ้ำ · prompt ชุดเดียวกับ ai/prompt.md temperature 0 max_tokens 256 logprobs → baseline_predictions.jsonl / predictions.jsonl ตาม schema), ai/loadgen/loadgen.py (ladder 1,2,4,8,16,32,64,128,256,512 · closed-loop stream:true stream_options include_usage · warm-up 10 s + วัด 60 s · t_first = chunk แรกที่มีข้อความ · หยุดเมื่อไม่ผ่าน SLO p95 ttft ≤ 2000 ms และ p5 speed ≥ 15.0 และ error < 1% 2 ขั้นติดกัน → loadgen_raw.jsonl · summarize.py → summary.json nearest-rank), ai/loadgen/failover.py (N_f = max(1, floor(ความจุ c3 × 0.5)) · 90 s · หยุด 8002 ที่วินาที 30 · นับ stream_broken → failover_timeline.json) และ dashboard/ (หน้า 1280×720 4 ช่อง + capture.py จับภาพทุก 20 วินาที เบลออีเมล/ยอดเงิน/API key ก่อนจับ)",
-      "detail": "อ้างอิง /workspace/cwn34b/spec/README.md หัวข้อ การวัดคุณภาพบนชุดวัดผลลับ, การวัด Serving, รูปแบบของไฟล์ผล, ขั้นที่ 4 timelapse และ /workspace/cwn34b/ref/lb/loadgen_receipt.py · ผู้ใช้ u ส่งครั้งที่ j ด้วย ORDER[(u+j) % len] · error = non-200, timeout, สตรีมขาดก่อน [DONE], completion_tokens < 2 · บันทึก request_id/x_upstream จาก header ตามจริง · ทุกบรรทัดมี tag hw-34b-cy2t4i"
+      "detail": "อ้างอิง /workspace/cwn34b/spec/README.md หัวข้อ การวัดคุณภาพบนชุดวัดผลลับ, การวัด Serving, รูปแบบของไฟล์ผล, ขั้นที่ 4 timelapse และ /workspace/cwn34b/ref/lb/loadgen_receipt.py · ผู้ใช้ u ส่งครั้งที่ j ด้วย ORDER[(u+j) % len] · error = non-200, timeout, สตรีมขาดก่อน [DONE], completion_tokens < 2 · บันทึก request_id/x_upstream จาก header ตามจริง · ทุกบรรทัดมี tag hw-34b-cy2t4i",
+      "timeout": 1500
     },
     {
       "id": "B12",
       "title": "รวมระบบ รัน Docker Compose โหมดจำลอง และ smoke test",
       "size": "M",
-      "depends_on": ["B06", "B08", "B11"],
+      "depends_on": [
+        "B06",
+        "B08",
+        "B11"
+      ],
       "skill": "cyolo",
       "difficulty": 3,
       "output": "TEST.md",
       "done": "cp .env.example .env && docker compose up -d --build ผ่านจริง · GET http://127.0.0.1:3430/api/health ตอบ 200 {\"status\":\"ok\"} · unit tests ผ่าน · smoke test (login 4 บัญชี, ค่าขอบ R1-R4, ชุด 30 ข้อความจบใน 60 s, reply-draft ยาวขึ้นระหว่างสตรีม, upstream 2 ตัวใน nginx_access.log, หยุด mock-ai-1 แล้วยังได้ผลครบ) ผ่าน และบันทึกผลใน TEST.md",
-      "detail": "เชื่อม Dispatcher และ SSE เข้ากับ web container ตรวจทุกไฟล์ใน app/ แก้จุดที่ประกอบกันไม่ได้ รัน unit tests (vitest) และ scripts/smoke.sh สรุปคำสั่งและผลลง TEST.md",
-      "exclusive": true
+      "detail": "เชื่อม Dispatcher และ SSE เข้ากับ web container ตรวจทุกไฟล์ใน app/ แก้จุดที่ประกอบกันไม่ได้ รัน unit tests (vitest) และ scripts/smoke.sh สรุปคำสั่งและผลลง TEST.md · ใช้ชื่อ compose project supporttriage34 (docker compose -p supporttriage34) ห้ามใช้ roadcount34 · ห้ามลบ container/volume ที่ไม่ใช่ของ compose นี้ · เสร็จแล้วให้ docker compose -p supporttriage34 down (เก็บ volume ได้) · เติมทุกส่วนที่บล็อกก่อนหน้าบันทึกไว้ใน board.md ว่ายังขาด (package.json dependencies, API/หน้าเว็บที่เหลือ, instrumentation.ts, mock-ai/server.py + Dockerfile, scripts/smoke.sh)",
+      "exclusive": true,
+      "timeout": 2400
     }
   ]
 }

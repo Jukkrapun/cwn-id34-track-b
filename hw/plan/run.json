@@ -1,0 +1,15 @@
+{
+ "history": [
+  {
+   "run_id": "supporttriage-20261218-132153",
+   "started": "2026-12-18T13:21:53+07:00",
+   "detach": true,
+   "accounts": [
+    "cyolo1",
+    "yolo1",
+    "yolo2"
+   ]
+  }
+ ],
+ "run_id": "supporttriage-20261218-132153"
+}

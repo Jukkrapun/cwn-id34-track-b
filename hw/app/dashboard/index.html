@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>SupportTriage · Live Training Dashboard</title>
+<meta name="viewport" content="width=1280">
+<style>
+  :root {
+    color-scheme: dark;
+    --page: #121211;
+    --surface-1: #1a1a19;
+    --surface-2: #242422;
+    --border: #383835;
+    --grid: #2c2c2a;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #8f8e86;
+    --series-1: #3987e5;   /* train loss · baseline */
+    --series-2: #d95926;   /* val loss · trained */
+    --seq-track: #184f95;
+    --good: #0ca30c;
+    --warning: #fab219;
+    --critical: #d03b3b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: var(--page);
+    color: var(--text-primary); font: 13px/1.35 "Inter", "Segoe UI", system-ui, sans-serif; }
+  .num { font-variant-numeric: tabular-nums; }
+  header { height: 44px; display: flex; align-items: center; gap: 14px; padding: 0 14px;
+    border-bottom: 1px solid var(--border); background: var(--surface-1); }
+  header h1 { font-size: 15px; font-weight: 600; margin: 0; }
+  header .tag { color: var(--text-secondary); }
+  header .spacer { flex: 1; }
+  .chip { padding: 3px 8px; border-radius: 4px; background: var(--surface-2); color: var(--text-secondary);
+    border: 1px solid var(--border); white-space: nowrap; }
+  .chip b { color: var(--text-primary); font-weight: 600; }
+  .phase { background: #1c5cab; color: #fff; border-color: #1c5cab; text-transform: uppercase; letter-spacing: .04em; }
+  .clock { font-size: 18px; font-weight: 600; letter-spacing: .02em; }
+  .offline { background: var(--critical); color: #fff; border-color: var(--critical); display: none; }
+  main { display: grid; grid-template-columns: 628px 628px; grid-template-rows: 322px 322px; gap: 8px; padding: 8px; }
+  section { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px;
+    display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+  section h2 { font-size: 13px; font-weight: 600; margin: 0 0 8px; display: flex; gap: 8px; align-items: baseline; }
+  section h2 .sub { color: var(--text-muted); font-weight: 400; font-size: 12px; margin-left: auto; }
+  /* 1 · Vast */
+  #vast-box { flex: 1; min-height: 0; border-radius: 4px; background: var(--surface-2); display: flex;
+    align-items: center; justify-content: center; overflow: hidden; }
+  #vast-img { width: 100%; height: 100%; object-fit: contain; object-position: top center; display: none; }
+  #vast-empty { color: var(--text-muted); }
+  /* 2 · GPU */
+  .gpu { padding: 6px 0 8px; border-bottom: 1px solid var(--grid); }
+  .gpu:last-child { border-bottom: 0; }
+  .gpu .title { display: flex; gap: 10px; color: var(--text-secondary); margin-bottom: 6px; }
+  .gpu .title b { color: var(--text-primary); }
+  .meter { display: grid; grid-template-columns: 64px 1fr 150px; align-items: center; gap: 10px; margin: 5px 0; }
+  .meter .lbl { color: var(--text-secondary); }
+  .meter .val { text-align: right; }
+  .track { height: 12px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+  .fill { height: 100%; border-radius: 4px; background: var(--series-1); width: 0; transition: width .4s; }
+  .spark { width: 100%; height: 34px; display: block; }
+  /* 3 · Train */
+  #loss-wrap { position: relative; flex: 1; min-height: 0; }
+  #loss { width: 100%; height: 100%; display: block; }
+  .legend { display: flex; gap: 14px; color: var(--text-secondary); font-size: 12px; }
+  .key { display: inline-flex; align-items: center; gap: 6px; }
+  .key i { display: inline-block; width: 14px; height: 2px; background: var(--series-1); }
+  .key i.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--series-2); }
+  .stats { display: flex; gap: 6px; margin-top: 6px; flex-wrap: nowrap; overflow: hidden; }
+  .tile { background: var(--surface-2); border-radius: 4px; padding: 4px 8px; white-space: nowrap; }
+  .tile .k { color: var(--text-muted); font-size: 11px; display: block; }
+  .tile .v { font-weight: 600; }
+  #tip { position: absolute; pointer-events: none; background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 4px; padding: 4px 8px; font-size: 12px; display: none; white-space: nowrap; }
+  /* 4 · Eval */
+  .erow { display: grid; grid-template-columns: 82px 1fr 92px; gap: 10px; align-items: center; margin: 6px 0 2px; }
+  .erow .name { font-weight: 600; display: flex; align-items: center; gap: 6px; }
+  .erow .name i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .bar { height: 18px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+  .bar div { height: 100%; border-radius: 4px; width: 0; transition: width .4s; }
+  .count { text-align: right; font-size: 16px; font-weight: 600; }
+  .detail { margin: 0 0 8px 92px; color: var(--text-secondary); display: flex; gap: 14px; }
+  .err0 { color: var(--text-secondary); }
+  .errN { color: #fff; background: var(--critical); border-radius: 3px; padding: 0 5px; }
+  .m3 { margin-top: auto; border-top: 1px solid var(--grid); padding-top: 6px; color: var(--text-secondary); }
+  .m3 b { color: var(--text-primary); }
+  .muted { color: var(--text-muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>SupportTriage · Live Training Dashboard</h1>
+  <span class="tag" id="tag">hw-34b-cy2t4i</span>
+  <span class="chip offline" id="offline">agent offline</span>
+  <span class="spacer"></span>
+  <span class="chip">nonce <b id="nonce" class="num">–</b></span>
+  <span class="chip">evidence <b id="sha" class="num">–</b></span>
+  <span class="chip phase" id="phase">–</span>
+  <span class="clock num" id="clock">--:--:-- UTC</span>
+</header>
+<main>
+  <section id="p-vast">
+    <h2>1 · Vast.ai Instances <span class="sub" id="vast-age">no capture yet</span></h2>
+    <div id="vast-box"><img id="vast-img" alt="Vast.ai instances page (email, balance and API key blurred)"><span id="vast-empty">waiting for capture.py</span></div>
+  </section>
+  <section id="p-gpu">
+    <h2>2 · nvidia-smi <span class="sub" id="gpu-age">–</span></h2>
+    <div id="gpus"><span class="muted">no GPU sample yet</span></div>
+  </section>
+  <section id="p-train">
+    <h2>3 · Training <span class="legend"><span class="key"><i></i>train loss</span><span class="key"><i class="dot"></i>val loss</span></span><span class="sub" id="train-sub">–</span></h2>
+    <div id="loss-wrap"><svg id="loss" role="img" aria-label="train loss and val loss by optimizer step"></svg><div id="tip"></div></div>
+    <div class="stats" id="val-tiles"></div>
+  </section>
+  <section id="p-eval">
+    <h2>4 · Eval progress · hidden set <span class="sub" id="eval-sub">–</span></h2>
+    <div id="eval"></div>
+    <div class="m3" id="m3"></div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (x, d = 0) => (x == null || isNaN(x)) ? '–' : Number(x).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const NS = 'http://www.w3.org/2000/svg';
+let state = null, offsetMs = 0, vastMeta = null;
+window.__dash = {stateAt: 0, vastAt: 0};
+
+function tick() {
+  const now = new Date(Date.now() + offsetMs);
+  $('clock').textContent = now.toISOString().slice(11, 19) + ' UTC';
+  if (vastMeta && vastMeta.captured_utc) {
+    const age = Math.max(0, Math.round((now - new Date(vastMeta.captured_utc)) / 1000));
+    $('vast-age').textContent = `captured ${age}s ago · blurred (${vastMeta.blurred ?? 0} items)`;
+  }
+}
+
+function age(iso) {
+  if (!iso) return '–';
+  return Math.max(0, Math.round((Date.now() + offsetMs - new Date(iso)) / 1000)) + 's ago';
+}
+
+function renderHeader(s) {
+  $('nonce').textContent = s.nonce || '–';
+  $('tag').textContent = s.tag || '';
+  $('sha').textContent = s.evidence_sha || '–';
+  $('phase').textContent = s.phase || 'no phase';
+}
+
+function spark(values, max) {
+  const w = 600, h = 34;
+  if (values.length < 2) return '';
+  const xs = (i) => (i / (values.length - 1)) * w, ys = (v) => h - 2 - (v / max) * (h - 4);
+  const d = values.map((v, i) => `${i ? 'L' : 'M'}${xs(i).toFixed(1)},${ys(v ?? 0).toFixed(1)}`).join('');
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><line x1="0" x2="${w}" y1="${h - 2}" y2="${h - 2}" stroke="var(--grid)"/><path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+}
+
+function renderGpus(s) {
+  $('gpu-age').textContent = s.gpu_error ? 'nvidia-smi error' : `sampled ${age(s.gpu_ts)} · every 2 s`;
+  if (!s.gpus || !s.gpus.length) {
+    $('gpus').innerHTML = `<span class="muted">${esc(s.gpu_error || 'no GPU sample yet')}</span>`;
+    return;
+  }
+  const hist = s.gpu_history || [];
+  $('gpus').innerHTML = s.gpus.map((g, k) => {
+    const mem = g.mem_total ? (100 * g.mem_used / g.mem_total) : 0;
+    const series = hist.map((row) => row[k + 1]);
+    return `<div class="gpu">
+      <div class="title"><b>GPU ${g.index}</b><span>${esc(g.name)}</span><span class="num">${fmt(g.temp)}°C</span><span class="num">${fmt(g.power)} W</span><span class="muted">…${esc(g.uuid)}</span></div>
+      <div class="meter"><span class="lbl">util</span><div class="track"><div class="fill" style="width:${Math.min(100, g.util || 0)}%"></div></div><span class="val num"><b>${fmt(g.util)}%</b></span></div>
+      <div class="meter"><span class="lbl">memory</span><div class="track"><div class="fill" style="width:${Math.min(100, mem)}%"></div></div><span class="val num">${fmt(g.mem_used)} / ${fmt(g.mem_total)} MiB</span></div>
+      <div class="meter"><span class="lbl muted">util 2 min</span>${spark(series, 100)}<span class="val muted num">${fmt(Math.max(0, ...series.filter((v) => v != null)))}% max</span></div>
+    </div>`;
+  }).join('');
+}
+
+function niceTicks(lo, hi, n) {
+  const span = hi - lo || 1, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((m) => span / m <= n) || mag * 10;
+  const out = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+
+function renderTrain(s) {
+  const svg = $('loss'), tr = s.train, val = s.val || [];
+  const W = svg.clientWidth || 600, H = svg.clientHeight || 220, m = {l: 44, r: 64, t: 8, b: 22};
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = '';
+  const pts = (tr && tr.points) || [];
+  if (!pts.length) {
+    $('train-sub').textContent = 'waiting for train-log.csv';
+    svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" fill="var(--text-muted)" text-anchor="middle">no train-log.csv yet</text>`;
+    $('val-tiles').innerHTML = '';
+    return;
+  }
+  const vpts = val.filter((v) => v.val_loss != null).map((v) => [v.step, v.val_loss]);
+  const all = pts.concat(vpts);
+  const xmax = Math.max(...all.map((p) => p[0]), 1), ymax = Math.max(...all.map((p) => p[1])) * 1.05;
+  const X = (x) => m.l + (x / xmax) * (W - m.l - m.r), Y = (y) => m.t + (1 - y / ymax) * (H - m.t - m.b);
+  let g = '';
+  for (const t of niceTicks(0, ymax, 4)) {
+    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--grid)"/>`;
+    g += `<text x="${m.l - 6}" y="${Y(t) + 4}" fill="var(--text-muted)" font-size="11" text-anchor="end">${t}</text>`;
+  }
+  for (const t of niceTicks(0, xmax, 6)) {
+    g += `<text x="${X(t)}" y="${H - 6}" fill="var(--text-muted)" font-size="11" text-anchor="middle">${t}</text>`;
+  }
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--border)"/>`;
+  const d = pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
+  g += `<path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>`;
+  for (const p of vpts) {
+    g += `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4.5" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="2"/>`;
+  }
+  const last = pts[pts.length - 1];
+  g += `<text x="${X(last[0]) + 6}" y="${Y(last[1]) + 4}" fill="var(--text-secondary)" font-size="11">${fmt(last[1], 3)}</text>`;
+  if (vpts.length) {
+    const lv = vpts[vpts.length - 1];
+    g += `<text x="${X(lv[0]) + 6}" y="${Y(lv[1]) - 8}" fill="var(--text-secondary)" font-size="11">val ${fmt(lv[1], 3)}</text>`;
+  }
+  g += `<line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--text-muted)" stroke-dasharray="3 3" visibility="hidden"/>`;
+  svg.innerHTML = g;
+  svg.onmousemove = (e) => {
+    const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width);
+    const step = ((x - m.l) / (W - m.l - m.r)) * xmax;
+    let best = pts[0];
+    for (const p of pts) if (Math.abs(p[0] - step) < Math.abs(best[0] - step)) best = p;
+    const xh = svg.querySelector('#xh');
+    xh.setAttribute('x1', X(best[0])); xh.setAttribute('x2', X(best[0])); xh.setAttribute('visibility', 'visible');
+    const v = val.find((q) => q.step === best[0]);
+    const tip = $('tip');
+    tip.innerHTML = `step <b>${best[0]}</b> · train loss <b>${fmt(best[1], 4)}</b>` + (v ? ` · val loss <b>${fmt(v.val_loss, 4)}</b>` : '');
+    tip.style.display = 'block';
+    tip.style.left = Math.min(r.width - 230, Math.max(0, e.clientX - r.left + 12)) + 'px';
+    tip.style.top = '4px';
+  };
+  svg.onmouseleave = () => { $('tip').style.display = 'none'; const xh = svg.querySelector('#xh'); if (xh) xh.setAttribute('visibility', 'hidden'); };
+  const l = tr.last || {};
+  const mins = tr.first_ts ? Math.round((Date.now() + offsetMs - new Date(tr.first_ts)) / 60000) : null;
+  $('train-sub').textContent = `step ${fmt(l.step)} · epoch ${fmt(l.epoch, 2)} · lr ${l.lr != null ? Number(l.lr).toExponential(1) : '–'}` + (mins != null && s.phase === 'train' ? ` · ${mins} / 60 min` : '');
+  const tiles = [`<div class="tile"><span class="k">train loss</span><span class="v num">${fmt(l.train_loss, 4)}</span></div>`];
+  for (const v of val.slice(-5)) {
+    tiles.push(`<div class="tile"><span class="k">epoch ${fmt(v.epoch, v.epoch % 1 ? 2 : 0)} · val</span><span class="v num">loss ${fmt(v.val_loss, 3)} · F1 ${fmt(v.val_metric, 3)}</span></div>`);
+  }
+  if (!val.length) tiles.push('<div class="tile"><span class="k">validation</span><span class="v muted">no val-log.csv row yet</span></div>');
+  $('val-tiles').innerHTML = tiles.join('');
+}
+
+function errBadge(n) {
+  return n ? `<span class="errN">⚠ errors ${fmt(n)}</span>` : `<span class="err0">errors 0</span>`;
+}
+
+function renderEval(s) {
+  const ev = s.eval || {};
+  const rows = [['baseline', 'var(--series-1)', 'baseline_predictions.jsonl'], ['trained', 'var(--series-2)', 'predictions.jsonl']];
+  const total = (ev.baseline && ev.baseline.total) || (ev.trained && ev.trained.total);
+  $('eval-sub').textContent = total ? `${total} items · ORDER from nonce · 4 concurrent · via NGINX :8080` : 'manifest.csv not found';
+  $('eval').innerHTML = rows.map(([k, color, file]) => {
+    const e = ev[k] || {done: 0, errors: 0, upstreams: {}};
+    const t = e.total || 0, pct = t ? Math.min(100, 100 * e.done / t) : 0;
+    const ups = Object.entries(e.upstreams || {}).map(([u, n]) => `${esc(u)} <b class="num">${fmt(n)}</b>`).join(' · ') || '<span class="muted">no answers yet</span>';
+    return `<div class="erow"><span class="name"><i style="background:${color}"></i>${k}</span>
+      <div class="bar"><div style="width:${pct}%;background:${color}"></div></div>
+      <span class="count num">${fmt(e.done)} / ${t ? fmt(t) : '–'}</span></div>
+      <div class="detail"><span class="muted">${file}</span>${errBadge(e.errors)}<span>${ups}</span></div>`;
+  }).join('');
+  const v = ev.val || {};
+  const part = (k) => v[k] ? `${k} <b class="num">${fmt(v[k].done)} / 800</b> ${errBadge(v[k].errors)}` : `${k} <span class="muted">–</span>`;
+  $('m3').innerHTML = `M3 validation (val_predictions.jsonl): ${part('baseline')} &nbsp; ${part('trained')}`;
+}
+
+async function loadState() {
+  try {
+    const r = await fetch('/api/state', {cache: 'no-store'});
+    const s = await r.json();
+    if (s.agent_error) throw new Error(s.agent_error);
+    state = s;
+    offsetMs = new Date(s.utc) - Date.now();
+    $('offline').style.display = 'none';
+    renderHeader(s); renderGpus(s); renderTrain(s); renderEval(s);
+    window.__dash.stateAt = Date.now();
+    window.__dash.phase = s.phase;
+  } catch (e) {
+    $('offline').style.display = 'inline';
+    $('offline').textContent = 'agent offline';
+  }
+}
+
+function loadVast() {
+  return new Promise((resolve) => {
+    fetch('/vast/meta.json', {cache: 'no-store'}).then((r) => r.json()).then((m) => { vastMeta = m; }).catch(() => {});
+    const img = new Image();
+    img.onload = () => { const el = $('vast-img'); el.src = img.src; el.style.display = 'block'; $('vast-empty').style.display = 'none'; window.__dash.vastAt = Date.now(); resolve(true); };
+    img.onerror = () => resolve(false);
+    img.src = '/vast/latest.jpg?t=' + Date.now();
+  });
+}
+
+// capture.py เรียกก่อนจับภาพทุกครั้ง: ดึงข้อมูลล่าสุดและภาพ Vast ใหม่ให้เสร็จก่อน
+window.dashRefresh = async () => { await Promise.all([loadState(), loadVast()]); tick(); return window.__dash; };
+
+setInterval(tick, 250);
+setInterval(loadState, 2000);
+setInterval(loadVast, 10000);
+window.dashRefresh();
+</script>
+</body>
+</html>

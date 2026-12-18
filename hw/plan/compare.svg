@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="792" viewBox="0 0 1500 792" font-family="Sarabun, Loma, Garuda, 'Noto Sans Thai', Tahoma, 'Noto Color Emoji', sans-serif">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9a9a9a"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#e8590c"/></marker></defs>
+<rect width="1500" height="792" fill="#ffffff"/>
+<rect width="1500" height="64" fill="#1e3a5f"/>
+<text x="30" y="42" font-size="26" font-weight="700" fill="#fff">แผน vs จริง · supporttriage</text>
+<text x="30" y="88" font-size="16" fill="#555">run supporttriage-20261218-132153 · ซ้าย = แผน KC-QUEST · ขวา = ที่ agent-team รันจริง</text>
+<text x="487.5" y="116" font-size="18" text-anchor="middle" font-weight="700" fill="#333">แผน (KC-QUEST) · 28.4 นาที</text>
+<text x="1162.5" y="116" font-size="18" text-anchor="middle" font-weight="700" fill="#333">จริง (agent-team) · 102.5 นาที</text>
+<line x1="180.0" y1="130" x2="180.0" y2="682" stroke="#eee"/><text x="180.0" y="700" font-size="12" text-anchor="middle" fill="#777">0</text>
+<line x1="288.14708002883924" y1="130" x2="288.14708002883924" y2="682" stroke="#eee"/><text x="288.14708002883924" y="700" font-size="12" text-anchor="middle" fill="#777">5</text>
+<line x1="396.2941600576785" y1="130" x2="396.2941600576785" y2="682" stroke="#eee"/><text x="396.2941600576785" y="700" font-size="12" text-anchor="middle" fill="#777">10</text>
+<line x1="504.4412400865177" y1="130" x2="504.4412400865177" y2="682" stroke="#eee"/><text x="504.4412400865177" y="700" font-size="12" text-anchor="middle" fill="#777">15</text>
+<line x1="612.588320115357" y1="130" x2="612.588320115357" y2="682" stroke="#eee"/><text x="612.588320115357" y="700" font-size="12" text-anchor="middle" fill="#777">20</text>
+<line x1="720.7354001441962" y1="130" x2="720.7354001441962" y2="682" stroke="#eee"/><text x="720.7354001441962" y="700" font-size="12" text-anchor="middle" fill="#777">25</text>
+<line x1="855.0" y1="130" x2="855.0" y2="682" stroke="#eee"/><text x="855.0" y="700" font-size="12" text-anchor="middle" fill="#777">0</text>
+<line x1="944.9707412223668" y1="130" x2="944.9707412223668" y2="682" stroke="#eee"/><text x="944.9707412223668" y="700" font-size="12" text-anchor="middle" fill="#777">15</text>
+<line x1="1034.9414824447335" y1="130" x2="1034.9414824447335" y2="682" stroke="#eee"/><text x="1034.9414824447335" y="700" font-size="12" text-anchor="middle" fill="#777">30</text>
+<line x1="1124.9122236671" y1="130" x2="1124.9122236671" y2="682" stroke="#eee"/><text x="1124.9122236671" y="700" font-size="12" text-anchor="middle" fill="#777">45</text>
+<line x1="1214.8829648894668" y1="130" x2="1214.8829648894668" y2="682" stroke="#eee"/><text x="1214.8829648894668" y="700" font-size="12" text-anchor="middle" fill="#777">60</text>
+<line x1="1304.8537061118336" y1="130" x2="1304.8537061118336" y2="682" stroke="#eee"/><text x="1304.8537061118336" y="700" font-size="12" text-anchor="middle" fill="#777">75</text>
+<line x1="1394.8244473342002" y1="130" x2="1394.8244473342002" y2="682" stroke="#eee"/><text x="1394.8244473342002" y="700" font-size="12" text-anchor="middle" fill="#777">90</text>
+<rect x="30" y="130" width="1440" height="46" fill="#fff"/>
+<text x="170" y="158" font-size="16" text-anchor="end" fill="#333">⚙️ B01</text>
+<rect x="180.0" y="139" width="43.52379235760635" height="28" rx="4" fill="#059669" fill-opacity="0.35" stroke="#059669"/>
+<text x="229.52379235760634" y="158" font-size="12" fill="#555">2.0</text>
+<rect x="855.0" y="139" width="21.193107932379714" height="28" rx="4" fill="#059669"/>
+<text x="882.1931079323797" y="158" font-size="12" fill="#555">3.5</text>
+<rect x="30" y="176" width="1440" height="46" fill="#fafafa"/>
+<text x="170" y="204" font-size="16" text-anchor="end" fill="#333">🖼️ B02</text>
+<rect x="180.0" y="185" width="26.669069935111754" height="28" rx="4" fill="#db2777" fill-opacity="0.35" stroke="#db2777"/>
+<text x="212.66906993511176" y="204" font-size="12" fill="#555">1.2</text>
+<rect x="855.0" y="185" width="6.597854356306892" height="28" rx="4" fill="#db2777"/>
+<text x="867.5978543563069" y="204" font-size="12" fill="#555">1.1</text>
+<rect x="30" y="222" width="1440" height="46" fill="#fff"/>
+<text x="170" y="250" font-size="16" text-anchor="end" fill="#333">⚙️ B03</text>
+<rect x="223.52379235760634" y="231" width="108.80948089401588" height="28" rx="4" fill="#059669" fill-opacity="0.35" stroke="#059669"/>
+<text x="338.33327325162224" y="250" font-size="12" fill="#555">5.0</text>
+<rect x="876.1931079323797" y="231" width="13.495611183355006" height="28" rx="4" fill="#059669"/>
+<text x="895.6887191157347" y="250" font-size="12" fill="#555">2.2</text>
+<rect x="30" y="268" width="1440" height="46" fill="#fafafa"/>
+<text x="170" y="296" font-size="16" text-anchor="end" fill="#333">🔍 B04</text>
+<rect x="223.52379235760634" y="277" width="84.9535868781543" height="28" rx="4" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb"/>
+<text x="314.4773792357606" y="296" font-size="12" fill="#555">3.9</text>
+<rect x="876.1931079323797" y="277" width="30.290149544863464" height="28" rx="4" fill="#2563eb"/>
+<text x="912.4832574772431" y="296" font-size="12" fill="#555">5.1</text>
+<rect x="30" y="314" width="1440" height="46" fill="#fff"/>
+<text x="170" y="342" font-size="16" text-anchor="end" fill="#333">⚙️ B05</text>
+<rect x="223.52379235760634" y="323" width="108.80948089401588" height="28" rx="4" fill="#059669" fill-opacity="0.35" stroke="#059669"/>
+<text x="338.33327325162224" y="342" font-size="12" fill="#555">5.0</text>
+<rect x="876.1931079323797" y="323" width="24.292100130039014" height="28" rx="4" fill="#059669"/>
+<text x="906.4852080624187" y="342" font-size="12" fill="#555">4.0</text>
+<rect x="30" y="360" width="1440" height="46" fill="#fafafa"/>
+<text x="170" y="388" font-size="16" text-anchor="end" fill="#333">🔍 B06</text>
+<rect x="332.33327325162224" y="369" width="169.9071737563086" height="28" rx="4" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb"/>
+<text x="508.2404470079308" y="388" font-size="12" fill="#555">7.9</text>
+<rect x="1218.1818920676203" y="369" width="36.78803641092332" height="28" rx="4" fill="#2563eb"/>
+<text x="1260.9699284785436" y="388" font-size="12" fill="#555">6.1</text>
+<rect x="30" y="406" width="1440" height="46" fill="#fff"/>
+<text x="170" y="434" font-size="16" text-anchor="end" fill="#333">🧠 B07</text>
+<rect x="332.33327325162224" y="415" width="176.92862292718098" height="28" rx="4" fill="#7c3aed" fill-opacity="0.35" stroke="#7c3aed"/>
+<text x="515.2618961788032" y="434" font-size="12" fill="#555">8.2</text>
+<rect x="906.5832249674902" y="415" width="64.77893368010402" height="28" rx="4" fill="#7c3aed"/>
+<text x="977.3621586475942" y="434" font-size="12" fill="#555">10.8</text>
+<rect x="30" y="452" width="1440" height="46" fill="#fafafa"/>
+<text x="170" y="480" font-size="16" text-anchor="end" fill="#333">🧠 B08</text>
+<rect x="509.2618961788032" y="461" width="176.92862292718092" height="28" rx="4" fill="#7c3aed" fill-opacity="0.35" stroke="#7c3aed"/>
+<text x="692.1905191059841" y="480" font-size="12" fill="#555">8.2</text>
+<rect x="971.3621586475942" y="461" width="42.78608582574774" height="28" rx="4" fill="#7c3aed"/>
+<text x="1020.148244473342" y="480" font-size="12" fill="#555">7.1</text>
+<rect x="30" y="498" width="1440" height="46" fill="#fff"/>
+<text x="170" y="526" font-size="16" text-anchor="end" fill="#333">🧠 B09</text>
+<rect x="223.52379235760634" y="507" width="176.92862292718095" height="28" rx="4" fill="#7c3aed" fill-opacity="0.35" stroke="#7c3aed"/>
+<text x="406.4524152847873" y="526" font-size="12" fill="#555">8.2</text>
+<rect x="1218.1818920676203" y="507" width="69.17750325097529" height="28" rx="4" fill="#7c3aed"/>
+<text x="1293.3593953185955" y="526" font-size="12" fill="#555">11.5</text>
+<rect x="30" y="544" width="1440" height="46" fill="#fafafa"/>
+<text x="170" y="572" font-size="16" text-anchor="end" fill="#333">⚙️ B10</text>
+<rect x="308.4773792357606" y="553" width="108.80948089401588" height="28" rx="4" fill="#059669" fill-opacity="0.35" stroke="#059669"/>
+<text x="423.2868601297765" y="572" font-size="12" fill="#555">5.0</text>
+<rect x="876.1931079323797" y="553" width="22.99252275682705" height="28" rx="4" fill="#059669"/>
+<text x="905.1856306892067" y="572" font-size="12" fill="#555">3.8</text>
+<rect x="30" y="590" width="1440" height="46" fill="#fff"/>
+<text x="170" y="618" font-size="16" text-anchor="end" fill="#333">🧠 B11</text>
+<rect x="417.2868601297765" y="599" width="88.46431146359049" height="28" rx="4" fill="#7c3aed" fill-opacity="0.35" stroke="#7c3aed"/>
+<text x="511.751171593367" y="618" font-size="12" fill="#555">4.1</text>
+<rect x="1287.4593628088428" y="599" width="133.75650195058526" height="28" rx="4" fill="#7c3aed"/>
+<text x="1427.215864759428" y="618" font-size="12" fill="#555">22.3</text>
+<rect x="30" y="636" width="1440" height="46" fill="#fafafa"/>
+<text x="170" y="664" font-size="16" text-anchor="end" fill="#333">⚙️ B12</text>
+<rect x="686.1905191059841" y="645" width="108.80948089401589" height="28" rx="4" fill="#059669" fill-opacity="0.35" stroke="#059669"/>
+<text x="801.0" y="664" font-size="12" fill="#555">5.0</text>
+<rect x="1421.2158647594279" y="645" width="48.78413524057213" height="28" rx="4" fill="#059669"/>
+<text x="1476.0" y="664" font-size="12" fill="#555">8.1</text>
+<text x="30" y="762" font-size="15" fill="#555">แท่งจาง = เวลาตามแผน · แท่งทึบ = เวลาจริง · ตัวเลข = นาทีของบล็อก · ตัวปรับ k = จริง ÷ แผน (แยกตามสกิล) บันทึกใน calib.json</text>
+</svg>

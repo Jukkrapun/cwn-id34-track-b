@@ -1,0 +1,5 @@
+## B06 progress
+- 13:3x อ่าน board, DESIGN.md §6-7, schema.sql, rules.ts, parse.ts, nginx.conf, mock-ai แล้ว · กำลังเขียน web/dispatcher/index.ts + instrumentation.ts
+- 13:39 เขียน web/dispatcher/index.ts · web/instrumentation.ts · web/lib/stream-bus.ts (ใช้ globalThis.__triageBus ตัวเดียวกับ app/api/_lib/bus.ts ของ B07) · unit tests 15/15 ผ่าน · กำลังทดสอบรวมกับ postgres+nginx+mock-ai ใน docker
+- 13:45 เสร็จ · unit 15/15 · integration 5/5 (30 รายการ 5.95 s · V9 UUUUNUUUUNUUNNNNNNNN · fail2/poison · SSE · recovery) · failover V16 20/20 OK · E2E ผ่าน next build + next start + SSE route ของ B07 (ttft 215 ms · delta 12 ครั้ง)
+- 14:27 รอบแก้ตามผู้ตรวจ: (1) recoverInterrupted() คง seq + attempts เดิม (DESIGN 7.3) และเติมแถว ATTEMPTS error='interrupted' ให้ความพยายามที่ถูกตัด · attempts=3 → ERROR ไม่ส่งครั้งที่ 4 (2) settleAttempt() บันทึก ATTEMPTS + upstream_stats + สถานะสุดท้ายใน transaction เดียว · publish final หลัง COMMIT · tsc ผ่าน · unit 15/15 · integration 7/7 (30 รายการ 5.85 s · V9 · V10 · SSE · restart@2 → X-Attempt 3 ครั้งเดียว · restart@3 → ERROR ไม่มีคำขอ · crash ก่อน COMMIT → ไม่มีแถว 200 ค้าง)

@@ -1,0 +1,3 @@
+- 13:42 B08: อ่าน DESIGN §9.4 + API ของ B07 แล้ว · กำลังเขียน layout/components/หน้าเว็บ
+- 13:45 B08: เขียนหน้า+components ครบ กำลัง typecheck/build
+- 13:48 B08: เสร็จ · tsc+next build ผ่าน · ทดสอบ Playwright ผ่านครบ (ลบ container ชั่วคราวแล้ว)

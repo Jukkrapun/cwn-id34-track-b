@@ -1,0 +1,82 @@
+name: supporttriage34
+
+x-mock: &mock
+  build: ./mock-ai
+  restart: unless-stopped
+  healthcheck:
+    test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:$$PORT/health', timeout=2)\""]
+    interval: 5s
+    timeout: 3s
+    retries: 12
+
+services:
+  web:
+    build: ./web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3430:3430"
+    env_file: .env
+    environment:
+      PORT: "3430"
+      HOSTNAME: "0.0.0.0"
+      TZ: Asia/Bangkok
+    volumes:
+      - ${GIT_METADATA_DIR:-../../.git}:/app/.git:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      nginx:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3430/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hw
+      POSTGRES_PASSWORD: hw
+      POSTGRES_DB: hw
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./web/db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U hw -d hw"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  nginx:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    depends_on:
+      mock-ai-0:
+        condition: service_healthy
+      mock-ai-1:
+        condition: service_healthy
+    environment:
+      AI_API_KEY: ${AI_API_KEY:?Set AI_API_KEY in .env}
+      NGINX_ENVSUBST_FILTER: ^AI_API_KEY$
+      NGINX_ENVSUBST_OUTPUT_DIR: /etc/nginx
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/templates/nginx.conf.template:ro
+      - ./logs:/var/log/hw
+
+  mock-ai-0:
+    <<: *mock
+    environment:
+      PORT: "8001"
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+
+  mock-ai-1:
+    <<: *mock
+    environment:
+      PORT: "8002"
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+
+volumes:
+  pgdata:

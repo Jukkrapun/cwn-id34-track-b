@@ -1,0 +1,43 @@
+▶ resume supporttriage-20261218-132153: รันใหม่เฉพาะ B09, B06, B11, B12 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: cyolo1, yolo1, yolo2
+▶ B09 → yolo2 (opus/xhigh)
+▶ B06#w1 → yolo2 (opus/xhigh)
+✔ B06#w1 ← yolo2 286.0s in=38 out=30670 
+▶ B06#r1 → cyolo1 (gpt-6.3-astra/xhigh)
+✔ B06#r1 ← cyolo1 82.3s in=550168 out=2031 
+✔ B06 APPROVED ในรอบ 1
+✔ B09 ← yolo2 691.5s in=54 out=37886 
+▶ B11 → yolo2 (opus/xhigh)
+✔ B11 ← yolo2 1338.8s in=134 out=129029 
+▶ B12 → cyolo1 (gpt-6.3-astra/high)
+✔ B12 ← cyolo1 487.9s in=4884331 out=14105 
+
+## สรุป run supporttriage-20261218-132153
+run directory: /workspace/.agent-team/supporttriage-20261218-132153
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | cyolo1 | gpt-6.3-astra/medium | 212.0 | 422061 | 3369 | ok |
+| B02 | cyolo1 | gpt-6.3-astra/low | 66.3 | 125163 | 556 | ok (PNG ตรวจ signature แล้ว: /workspace/plans/supporttriage/app/web/public/logo.png) |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 135.5 | 375656 | 4130 | ok |
+| B04 | cyolo1,yolo1 | gpt-6.3-astra/high,opus/high | 303.2 | 263843 | 30532 | ok (APPROVED รอบ 1 โดย cyolo1) |
+| B05 | cyolo1 | gpt-6.3-astra/high | 242.6 | 894060 | 6579 | ok |
+| B09 | yolo1,yolo2 | opus/xhigh | 691.5 | 210 | 38569 | ok |
+| B10 | cyolo1 | gpt-6.3-astra/high | 229.9 | 1044622 | 7169 | ok |
+| B06 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/xhigh,opus/xhigh | 368.3 | 1430171 | 112050 | ok (APPROVED รอบ 1 โดย cyolo1) |
+| B07 | yolo1 | opus/high | 647.6 | 92 | 51156 | ok |
+| B11 | yolo2 | opus/xhigh | 1338.8 | 134 | 129029 | ok |
+| B08 | yolo1 | opus/high | 427.3 | 76 | 40836 | ok |
+| B12 | cyolo1 | gpt-6.3-astra/high | 487.9 | 4884331 | 14105 | ok |
+
+การย้ายงานลูกทีม:
+| งาน | จาก | ไป | เหตุผล | เวลา |
+|---|---|---|---|---|
+| B11 | yolo1 |  | บัญชี yolo1 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80% | 13:42:49 |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | session 2% · week 12% (ข้อมูล 2026-12-18 10:07) |
+| yolo1 | session 89% · week 76% (ข้อมูล 2026-12-18 14:22) |
+| yolo2 | session 47% · week 69% (ข้อมูล 2026-12-18 14:56) |

@@ -28,3 +28,31 @@ Files and grading targets (must fully satisfy rows A1, A2a, A2b, A2c, A3a, A3b, 
 
 Be precise; no placeholder text. When done, report the file list with line counts and any spec ambiguities you resolved.
 ```
+
+## ระยะ B · B1–B3 (18 ธ.ค. 2569)
+
+### พรอมต์ของผู้ใช้
+- "เริ่มระยะ B"
+- "ผม switch user yolo2 เป็นคนละบัญชีเสร็จแล้วครับ"
+- "เริ่มรันแทร็ก B เลยครับ"
+
+### คำสั่งที่ session หลักรัน
+- ปรับ `blocks.json` ตามบทเรียนแทร็ก A:
+  - timeout ต่อบล็อก 900–2,400 วินาที
+  - review `max_rounds` 3
+  - B12 ใช้ compose project `supporttriage34`
+- `dagplan.py dag` → `plan` (ใช้ k จากแทร็ก A ได้ `PLAN-run.md`) → `export`
+- แก้ `graph.json` ให้แต่ละบล็อกเขียนได้ทั้งโฟลเดอร์ แทนข้อจำกัดไฟล์เดียว → `run supporttriage --detach`
+- รอบแรก run_id `supporttriage-20261218-132153` (`hw/plan/run.log`) ได้ 8/12:
+  - B09 timeout เพราะ dry-run ค้าง
+  - B06 ผู้ตรวจขอแก้ 2 ข้อแต่ไม่มีบัญชี Claude ว่าง
+  - B11/B12 ถูกบล็อก
+- resume 14:22 หลังโควตา session ของ yolo2 รีเซ็ต: `team.py run graph-fix.json --resume supporttriage-20261218-132153 --recheck` (`hw/plan/run-resume.log`)
+  - B09: ให้ใช้ไฟล์เดิม · ทุกคำสั่ง `timeout 120` · ห้ามเปิด server ค้าง
+  - B06: ใส่ข้อเสนอ 2 ข้อของผู้ตรวจ
+  - B11: ปิด mock server ก่อนตอบ
+- `dagplan.py report supporttriage` → `hw/plan/REPORT.md`, `gantt-actual.png`, `compare.png`, `calib.json`
+
+### คำตอบ
+- คำตอบของแต่ละบล็อกอยู่ที่ `hw/agent-team/supporttriage-20261218-132153/out/*.md`
+- กระดานกลางอยู่ที่ `board.md` และ ledger อยู่ที่ `ledger.jsonl`
