@@ -1,0 +1,8 @@
+# TC-SYS-4 phase a: GPU mode against the stub with a different key
+services:
+  web:
+    environment:
+      AI_MODE: gpu
+      AI_BASE_URL: http://stub-ai:8090
+      AI_API_KEY: fr20-test-key
+      VAST_INSTANCE_ID: fr20-test

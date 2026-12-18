@@ -1,0 +1,5 @@
+# TC-SYS-4 phase d: test API disabled
+services:
+  web:
+    environment:
+      ENABLE_TEST_API: "0"

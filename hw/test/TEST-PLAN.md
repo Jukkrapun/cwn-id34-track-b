@@ -32,7 +32,7 @@
 | บัญชี | `staff1` (U1) · `staff2` (U2) · `reviewer1` · `admin1` · รหัส `Hw-test-pass` |
 | เครื่องมือ | Node.js 22 · `@playwright/test` (Chromium) · `ffmpeg` / `ffprobe` (แปลงและตรวจ GIF) · `docker compose` (TC-SYS-2 · TC-SYS-3 · TC-SYS-4 · TC-G5-3) |
 | พอร์ตร่วม | พอร์ต 3430 ใช้ร่วมกับอีกแทร็ก → ก่อนเปิด stack ต้องถือล็อก `final-homework/.stack-lock` และปล่อยหลัง `docker compose -p supporttriage34 down` |
-| การตั้ง Playwright | `workers: 1` · `retries: 0` สำหรับรอบที่นับผล · `video: 'on'` 1280 × 720 · `timeout` ต่อ TC 120 วินาที · ยกเว้น TC ระดับ API ที่ใช้เวลาจริงเกิน 60 วินาที (P2 ทั้งหมด): TC-G10-1 240 วินาที · TC-G10-2 300 วินาที · TC-UI-1 240 วินาที · TC-SYS-4 480 วินาที · TC-G5-3 480 วินาที |
+| การตั้ง Playwright | `workers: 1` · `retries: 0` สำหรับรอบที่นับผล · `video: 'on'` 960 × 540 และ viewport 960 × 540 (ตาม brief ระยะ D4) · `timeout` ต่อ TC 120 วินาที · ยกเว้น TC ระดับ API ที่ใช้เวลาจริงเกิน 60 วินาที (P2 ทั้งหมด): TC-G10-1 240 วินาที · TC-G10-2 300 วินาที · TC-UI-1 240 วินาที · TC-SYS-4 480 วินาที · TC-G5-3 480 วินาที |
 
 **เงื่อนไขก่อนรันแยกตามรอบ** (ใช้แทน PRE-0 เดิม)
 
@@ -372,20 +372,20 @@ P1 = 54 ข้อ · P2 = 6 ข้อ (TC-G2-4 · TC-G5-3 · TC-G10-2 · TC-SYS-
 |---|---|
 | ปลายทาง | `hw/evidence/gif/TC-<ID>.gif` (เช่น `TC-R1-1.gif` · `TC-SSE-1.gif`) ตามโจทย์กลางและโจทย์ข้อ 5 หัวข้อ 10 |
 | รูปแบบคงที่ | **10 fps** · กว้าง **960 px** ทุกไฟล์ (ไม่ลด fps เพื่อลดขนาด) |
-| การอัด | Playwright `video: 'on'` (1280 × 720) ต่อ page · ข้อมูลจำนวนมาก (G6 · G10 · UI-1) สร้างผ่าน API ใน context ที่ไม่อัด · TC ที่มีหลาย session (เช่น LOGIN-1 · G12 · G6-1 · G8-4) ได้ video หลายไฟล์ → รวมเป็นไฟล์เดียวตามลำดับเวลาด้วย `concat` |
-| ช่วงภาพที่ต้องเก็บ | สคริปต์บันทึก timestamp ของ "จุดสำคัญ" ต่อ TC (`mark('submit')` · `mark('final')` ฯลฯ) ลงไฟล์ JSON · ตัวแปลงใช้ `trim` ตัดช่วงรอบจุดสำคัญแต่ละจุด (อย่างน้อย 1.5 วินาทีต่อจุด · ผลสุดท้ายค้าง ≥ 2 วินาที) แล้ว `concat` · ช่วงรอยาว (G5-1 · G5-3 · SYS-2 · SYS-4 · G10) เร่งด้วย `setpts` เฉพาะช่วงรอ ไม่ตัดขั้นตอนที่ตรวจทิ้ง |
+| การอัด | Playwright `video: 'on'` (960 × 540) ต่อ page · ข้อมูลจำนวนมาก (G6 · G10 · UI-1) สร้างผ่าน API ใน context ที่ไม่อัด · TC ที่มีหลาย session (เช่น LOGIN-1 · G12 · G6-1 · G8-4) ได้ video หลายไฟล์ → รวมเป็นไฟล์เดียวตามลำดับเวลาด้วย `concat` |
+| ช่วงภาพที่ต้องเก็บ | (แก้ใน D4) ไม่ตัดภาพทิ้ง: ต่อวิดีโอทุกไฟล์ของ TC ตามลำดับด้วย `concat` แล้วถ้ารวมเกิน 19.5 วินาทีเร่งทั้งไฟล์ด้วย `setpts` ให้เหลือ ≤ 19.5 วินาที (ตาม brief D4 "speed up rather than cut away") · ข้อมูลจำนวนมากสร้างผ่าน API ก่อนเปิดหน้า จึงไม่กินเวลาภาพ · ทุก TC ค้างภาพผลสุดท้าย ≥ 0.8 วินาที |
 | ฉากหลักของ TC ยาว | TC-SYS-2: หยุด `mock-ai-1` (ข้อความบนหน้า HTML ชั่วคราว) → ส่ง 20 → ตาราง 20 แถว → `/telemetry` `down` · TC-G5-3: ส่ง 5 บรรทัด → แถวจบ (เร่ง) → ตาราง `attempts` / `error` · TC-SYS-4: `build-stamp` `gpu` + log ของ stub → ERROR `connect` → ERROR `http_401` → 404 → `build-stamp` `mock` · TC-G10-2 / TC-UI-1: เฉพาะหน้าผลหลังสร้างข้อมูล |
-| การแปลง | `ffmpeg -f concat -i <segments>.txt -vf "fps=10,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer" hw/evidence/gif/TC-<ID>.gif` · สคริปต์ `hw/test/e2e/tools/make-gif.mjs` (วางแผน) |
-| ขนาด | เป้าเฉลี่ย ≤ **1.3 MB** ต่อไฟล์ (61 × 1.3 ≈ 79 MB ≤ 80 MB) · เพดาน 3 MB · ถ้าเกินลด `max_colors` เป็น 64 → 48 แล้วจึงตัดช่วงรอให้สั้นลง |
+| การแปลง | `ffmpeg -i v1.webm [-i v2.webm …] -filter_complex "concat…,setpts=F*PTS,fps=10,scale=960:-2,split[a][b];[a]palettegen=max_colors=64[p];[b][p]paletteuse=dither=bayer" hw/evidence/gif/TC-<ID>.gif` · สคริปต์ `hw/test/e2e/tools/make-gifs.mjs` |
+| ขนาด | เป้าเฉลี่ย ≤ **1.2 MB** ต่อไฟล์ (61 × 1.2 ≈ 73 MB ≤ 80 MB) · เพดาน 3 MB · ตัวแปลงเริ่ม `max_colors=64` แล้วลด 48 → 32 → 24 → 16 จนไฟล์ ≤ 1.5 MB |
 | TC ที่ตรวจ API อย่างเดียวบางขั้น | (TC-G6-4 · TC-SYS-3 · TC-SYS-4 · TC-G5-3 · ส่วน API ของ G12) แสดงผล HTTP บนหน้า HTML ชั่วคราวที่สคริปต์สร้าง (`page.setContent`) ให้เห็นรหัส header และ body ในภาพ |
 | เนื้อหาในภาพ | เห็นขั้นตอนสำคัญและผลที่ตรวจ · `build-stamp` อย่างน้อย 1 เฟรม · ไม่มีรหัสผ่านหรือ key (ช่องรหัสผ่านเป็น `type=password` · TC-SYS-4 แสดง `Authorization` ของ stub เป็น `Bearer fr20-***`) |
 | การตรวจหลังแปลง | `ffprobe` ทุกไฟล์: ความยาว ≤ 20 วินาที · `r_frame_rate` = 10/1 · width = 960 · ขนาด ≤ 3 MB · รวมทั้งโฟลเดอร์ ≤ 80 MB → เขียนตารางผลลง `TEST-REPORT.md` · ไม่ผ่านให้แปลงใหม่ |
 
-## 10. ไฟล์สคริปต์ที่วางแผน (`hw/test/e2e/`)
+## 10. ไฟล์สคริปต์ (`hw/test/e2e/specs/` · helper ใน `hw/test/e2e/helpers/`)
 
 | ไฟล์ | Test Case |
 |---|---|
-| `helpers/api.ts` | reset · pause/resume · `quiesce()` · `avoidMidnight()` · login (API/UI) · ส่ง API · รอจบ · อ่าน `telemetry-pending` · เติมคิว · `mark()` |
+| `helpers/api.ts` · `helpers/fixtures.ts` · `helpers/global-setup.ts` · `helpers/global-teardown.ts` | reset · pause/resume · `quiesce()` · `avoidMidnight()` · login (API/UI) · ส่ง API · รอจบ · อ่าน `telemetry-pending` · เติมคิว · context เพิ่มต่อผู้ใช้พร้อมวิดีโอ (`openAs`) · ตรวจ PRE-D4/D5 และคืน stack |
 | `helpers/compose.ts` | เปลี่ยน/คืนค่าแวดล้อมของ `web` · stop/start `mock-ai-1` · อ่าน `nginx_access.log` |
 | `fixtures/stub-ai.mjs` · `fixtures/compose.stub.yml` · `fixtures/env/*.yml` | upstream ทดสอบและ override ของ TC-G5-3 · TC-SYS-4 |
 | `access.spec.ts` | TC-LOGIN-1 · TC-G12-1 · TC-G12-2 · TC-G12-3 |

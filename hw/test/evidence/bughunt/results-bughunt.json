@@ -1,0 +1,2738 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\JukkrapunMaikam\\AppData\\Local\\nvm\\v24.22.1\\node.exe",
+      "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\playwright.config.ts",
+    "rootDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-b/hw/test/e2e/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\global-setup.ts",
+    "globalTeardown": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-b/hw/test/.work/results-bughunt",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-b/hw/test/e2e/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs",
+        "snapshotDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 540
+          },
+          "video": "off",
+          "screenshot": "only-on-failure",
+          "trace": "off",
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\evidence\\bughunt\\results-bughunt.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\evidence\\bughunt\\junit-bughunt.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "access.spec.ts",
+      "file": "access.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-LOGIN-1 four accounts log in · wrong password rejected · no-prefix line is OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4313,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:41:24.993Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-a66d37691c9fa9b0b6f6",
+          "file": "access.spec.ts",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-1 G12 submitter sees own unit only (incl. SSE) · reviewer sees all",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4311,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:41:29.383Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-62be3137c2d23d567f1a",
+          "file": "access.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-2 G12 admin sees only /telemetry and no customer text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2497,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:41:33.698Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-c2297334023126e9cf8b",
+          "file": "access.spec.ts",
+          "line": 77,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-3 G12 anonymous · submitter · reviewer cannot exceed their rights",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2687,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:41:36.198Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-2a4d93cd0ae1ab03af30",
+          "file": "access.spec.ts",
+          "line": 95,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "capacity.spec.ts",
+      "file": "capacity.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-1 G6 P+n = 199 and 200 are accepted",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1652,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:21:20",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts",
+                      "column": 20,
+                      "line": 21
+                    },
+                    "snippet": " \u001b[90m 19 |\u001b[39m   \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'telemetry-pending'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'199'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m   \u001b[36mconst\u001b[39m b \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m uiSubmit(page\u001b[33m,\u001b[39m \u001b[33mQ\u001b[39m(\u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'last'\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m   expect(b\u001b[33m.\u001b[39mstatus)\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m   expect(b\u001b[33m.\u001b[39mbody\u001b[33m.\u001b[39mitems)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mreload()\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'telemetry-pending'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'200'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts",
+                        "column": 20,
+                        "line": 21
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n\n  19 |   await expect(admin.getByTestId('telemetry-pending')).toHaveText('199');\n  20 |   const b = await uiSubmit(page, Q(1, 'last'));\n> 21 |   expect(b.status).toBe(201);\n     |                    ^\n  22 |   expect(b.body.items).toBe(1);\n  23 |   await admin.reload();\n  24 |   await expect(admin.getByTestId('telemetry-pending')).toHaveText('200');\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:21:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:41:38.893Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\\test-failed-2.png"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts",
+                    "column": 20,
+                    "line": 21
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-e44909f09d210246439e",
+          "file": "capacity.spec.ts",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-2 G6 P=200 counting PROCESSING and both units → 429 Retry-After 60 · urgent accepted",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 23481,
+                  "error": {
+                    "message": "Error: fillQueue → 429",
+                    "stack": "Error: fillQueue → 429\n    at fillQueue (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:145:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:41:3",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                      "column": 33,
+                      "line": 145
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m..\\helpers\\api.ts:145\n\n \u001b[90m 143 |\u001b[39m     \u001b[36mconst\u001b[39m lines \u001b[33m=\u001b[39m \u001b[33mArray\u001b[39m\u001b[33m.\u001b[39mfrom({ length\u001b[33m:\u001b[39m size }\u001b[33m,\u001b[39m (_\u001b[33m,\u001b[39m k) \u001b[33m=>\u001b[39m \u001b[32m`[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m     \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m submitApi(ctx\u001b[33m,\u001b[39m lines)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus \u001b[33m!==\u001b[39m \u001b[35m201\u001b[39m) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`fillQueue → ${r.status}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     n \u001b[33m+=\u001b[39m size\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m   }\n \u001b[90m 148 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                        "column": 33,
+                        "line": 145
+                      },
+                      "message": "Error: fillQueue → 429\n\n   at ..\\helpers\\api.ts:145\n\n  143 |     const lines = Array.from({ length: size }, (_, k) => `[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`);\n  144 |     const r = await submitApi(ctx, lines);\n> 145 |     if (r.status !== 201) throw new Error(`fillQueue → ${r.status}`);\n      |                                 ^\n  146 |     n += size;\n  147 |   }\n  148 | }\n    at fillQueue (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:145:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:41:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:41:40.916Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                    "column": 33,
+                    "line": 145
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-d9a44639bee426b140e3",
+          "file": "capacity.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-3 G6 urgent batch accepted when queue is full (QUEUED only) and not counted",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1858,
+                  "error": {
+                    "message": "Error: fillQueue → 429",
+                    "stack": "Error: fillQueue → 429\n    at fillQueue (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:145:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:70:3",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                      "column": 33,
+                      "line": 145
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m..\\helpers\\api.ts:145\n\n \u001b[90m 143 |\u001b[39m     \u001b[36mconst\u001b[39m lines \u001b[33m=\u001b[39m \u001b[33mArray\u001b[39m\u001b[33m.\u001b[39mfrom({ length\u001b[33m:\u001b[39m size }\u001b[33m,\u001b[39m (_\u001b[33m,\u001b[39m k) \u001b[33m=>\u001b[39m \u001b[32m`[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m     \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m submitApi(ctx\u001b[33m,\u001b[39m lines)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus \u001b[33m!==\u001b[39m \u001b[35m201\u001b[39m) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`fillQueue → ${r.status}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     n \u001b[33m+=\u001b[39m size\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m   }\n \u001b[90m 148 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                        "column": 33,
+                        "line": 145
+                      },
+                      "message": "Error: fillQueue → 429\n\n   at ..\\helpers\\api.ts:145\n\n  143 |     const lines = Array.from({ length: size }, (_, k) => `[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`);\n  144 |     const r = await submitApi(ctx, lines);\n> 145 |     if (r.status !== 201) throw new Error(`fillQueue → ${r.status}`);\n      |                                 ^\n  146 |     n += size;\n  147 |   }\n  148 | }\n    at fillQueue (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:145:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:70:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:04.819Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                    "column": 33,
+                    "line": 145
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-13c17f712c91919936f5",
+          "file": "capacity.spec.ts",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-4 G6 Retry-After formula at rounding edges (201 · 208 · 209 · 230)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1821,
+                  "error": {
+                    "message": "Error: fillQueue → 429",
+                    "stack": "Error: fillQueue → 429\n    at fillQueue (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:145:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:89:3",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                      "column": 33,
+                      "line": 145
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m..\\helpers\\api.ts:145\n\n \u001b[90m 143 |\u001b[39m     \u001b[36mconst\u001b[39m lines \u001b[33m=\u001b[39m \u001b[33mArray\u001b[39m\u001b[33m.\u001b[39mfrom({ length\u001b[33m:\u001b[39m size }\u001b[33m,\u001b[39m (_\u001b[33m,\u001b[39m k) \u001b[33m=>\u001b[39m \u001b[32m`[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m     \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m submitApi(ctx\u001b[33m,\u001b[39m lines)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus \u001b[33m!==\u001b[39m \u001b[35m201\u001b[39m) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`fillQueue → ${r.status}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     n \u001b[33m+=\u001b[39m size\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m   }\n \u001b[90m 148 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                        "column": 33,
+                        "line": 145
+                      },
+                      "message": "Error: fillQueue → 429\n\n   at ..\\helpers\\api.ts:145\n\n  143 |     const lines = Array.from({ length: size }, (_, k) => `[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`);\n  144 |     const r = await submitApi(ctx, lines);\n> 145 |     if (r.status !== 201) throw new Error(`fillQueue → ${r.status}`);\n      |                                 ^\n  146 |     n += size;\n  147 |   }\n  148 | }\n    at fillQueue (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:145:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\capacity.spec.ts:89:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:07.055Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                    "column": 33,
+                    "line": 145
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-b8c19da38a3aff056e80",
+          "file": "capacity.spec.ts",
+          "line": 86,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "dashboard.spec.ts",
+      "file": "dashboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-DASH-1 Live Training Dashboard shows 4 panels at 1280×720",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3953,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:09.264Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "90cda532ab82d274b30b-c652a700293b2bd93a19",
+          "file": "dashboard.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "dispatcher-order.spec.ts",
+      "file": "dispatcher-order.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G4-1 G4 no more than 4 urgent in a row while normal waits (V9)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7351,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:13.297Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-77a6be585fbb4d73e612",
+          "file": "dispatcher-order.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-2 G4 no normal waiting → urgent unlimited in a row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5791,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:20.651Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-6214a87c01688851fcaa",
+          "file": "dispatcher-order.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-3 G4 three urgent in a row (below line)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4197,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:26.446Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-f41cfcd2825164f20674",
+          "file": "dispatcher-order.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-4 G4 exactly four urgent then fifth waits for one normal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4234,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:30.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-3c26d8fd07f8063365a5",
+          "file": "dispatcher-order.spec.ts",
+          "line": 48,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "mode-switch.spec.ts",
+      "file": "mode-switch.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SYS-4 FR-20 switch AI_MODE · AI_BASE_URL · AI_API_KEY by env · test API off gives 404",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 480000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 49693,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:42:34.886Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d407bf750cc1092428b-a376b2653b83c95dc416",
+          "file": "mode-switch.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "override.spec.ts",
+      "file": "override.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G8-1 G8 reason of 9 characters (also with outer spaces) is rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3754,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:24.586Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-c30c6de72b936ac72d21",
+          "file": "override.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-2 G8 reason of 10 characters accepted · original label and history kept",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3537,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:28.343Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-f85a0630cba6c829f275",
+          "file": "override.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-3 G8 reason of 11 characters (English and Thai) accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5256,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:31.883Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-2f6b08bb18bd6f552db0",
+          "file": "override.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-4 G8 roles and non-overridable statuses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4417,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:37.142Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-7eb1757fe09e42a902e5",
+          "file": "override.spec.ts",
+          "line": 75,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "report.spec.ts",
+      "file": "report.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G9-1 G9 rate 60.0 excludes INVALID · G10 equal is not red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3693,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:41.566Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-a4755e65790fe26155db",
+          "file": "report.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-2 G9 uses status after override",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4146,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:45.261Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-75b4f8ff36ad20ed896b",
+          "file": "report.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-3 G9 round half up per unit (6.25 → 6.3 · 66.67 → 66.7)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7029,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:49.409Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-bb0bc6c7f6d9698433b2",
+          "file": "report.spec.ts",
+          "line": 60,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-1 G10 59.9 is red · 60.1 is not red",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4110,
+                  "error": {
+                    "message": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}",
+                    "stack": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}\n    at seed (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:134:33)\n    at seedFor (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:12:3)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:76:3",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                      "column": 33,
+                      "line": 134
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m..\\helpers\\api.ts:134\n\n \u001b[90m 132 |\u001b[39m     }\n \u001b[90m 133 |\u001b[39m     \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m submitApi(ctx\u001b[33m,\u001b[39m chunk)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 134 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus \u001b[33m!==\u001b[39m \u001b[35m201\u001b[39m) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`seed batch → ${r.status} ${JSON.stringify(r.body)}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 135 |\u001b[39m   }\n \u001b[90m 136 |\u001b[39m }\n \u001b[90m 137 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                        "column": 33,
+                        "line": 134
+                      },
+                      "message": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}\n\n   at ..\\helpers\\api.ts:134\n\n  132 |     }\n  133 |     const r = await submitApi(ctx, chunk);\n> 134 |     if (r.status !== 201) throw new Error(`seed batch → ${r.status} ${JSON.stringify(r.body)}`);\n      |                                 ^\n  135 |   }\n  136 | }\n  137 |\n    at seed (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:134:33)\n    at seedFor (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:12:3)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:76:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:43:56.442Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                    "column": 33,
+                    "line": 134
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-11281ef6eacf3546e511",
+          "file": "report.spec.ts",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-2 G10 colour after rounding: 59.95 → 60.0 not red",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10001,
+                  "error": {
+                    "message": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}",
+                    "stack": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}\n    at seed (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:134:33)\n    at seedFor (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:12:3)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:88:3",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                      "column": 33,
+                      "line": 134
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m..\\helpers\\api.ts:134\n\n \u001b[90m 132 |\u001b[39m     }\n \u001b[90m 133 |\u001b[39m     \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m submitApi(ctx\u001b[33m,\u001b[39m chunk)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 134 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus \u001b[33m!==\u001b[39m \u001b[35m201\u001b[39m) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`seed batch → ${r.status} ${JSON.stringify(r.body)}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 135 |\u001b[39m   }\n \u001b[90m 136 |\u001b[39m }\n \u001b[90m 137 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                        "column": 33,
+                        "line": 134
+                      },
+                      "message": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}\n\n   at ..\\helpers\\api.ts:134\n\n  132 |     }\n  133 |     const r = await submitApi(ctx, chunk);\n> 134 |     if (r.status !== 201) throw new Error(`seed batch → ${r.status} ${JSON.stringify(r.body)}`);\n      |                                 ^\n  135 |   }\n  136 | }\n  137 |\n    at seed (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:134:33)\n    at seedFor (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:12:3)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\report.spec.ts:88:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:44:00.870Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                    "column": 33,
+                    "line": 134
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-d28dd9394865e0b926e4",
+          "file": "report.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "TC-G11-1 G11 CSV columns and values match report-row · NA · selected date used",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7689,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:44:11.280Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-234f6137f1ef16babcce",
+          "file": "report.spec.ts",
+          "line": 96,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "results-page.spec.ts",
+      "file": "results-page.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-UI-1 results page shows 300 rows newest first and filters by status",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 9828,
+                  "error": {
+                    "message": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}",
+                    "stack": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}\n    at seed (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:134:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts:11:5",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                      "column": 33,
+                      "line": 134
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m..\\helpers\\api.ts:134\n\n \u001b[90m 132 |\u001b[39m     }\n \u001b[90m 133 |\u001b[39m     \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m submitApi(ctx\u001b[33m,\u001b[39m chunk)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 134 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus \u001b[33m!==\u001b[39m \u001b[35m201\u001b[39m) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`seed batch → ${r.status} ${JSON.stringify(r.body)}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 135 |\u001b[39m   }\n \u001b[90m 136 |\u001b[39m }\n \u001b[90m 137 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                        "column": 33,
+                        "line": 134
+                      },
+                      "message": "Error: seed batch → 429 {\"error\":\"คิวเต็ม ลองใหม่อีก 1 นาที\",\"code\":\"queue_full\",\"rule\":\"G6\",\"retry_after\":60}\n\n   at ..\\helpers\\api.ts:134\n\n  132 |     }\n  133 |     const r = await submitApi(ctx, chunk);\n> 134 |     if (r.status !== 201) throw new Error(`seed batch → ${r.status} ${JSON.stringify(r.body)}`);\n      |                                 ^\n  135 |   }\n  136 | }\n  137 |\n    at seed (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts:134:33)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts:11:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:44:19.044Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\api.ts",
+                    "column": 33,
+                    "line": 134
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8a0374738e7cf4cebcab-c867380f3cbd9158a8a0",
+          "file": "results-page.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "retry.spec.ts",
+      "file": "retry.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G5-1 G5 V10 mix in one batch: fail2 → OK/3 · poison → ERROR/3 · plain → OK/1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11181,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:44:29.180Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d4db9983fd58b264f38-1b2b4d4ae4ae211cf12a",
+          "file": "retry.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 resubmit urgent ERROR item keeps urgent flag · new batch · own unit only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6862,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:44:40.435Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d4db9983fd58b264f38-16568deddaa4f246b756",
+          "file": "retry.spec.ts",
+          "line": 39,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "retry-stub.spec.ts",
+      "file": "retry-stub.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G5-3 G5 stream broken · bad JSON · 58 s OK · 62 s timeout via stub upstream",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 480000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 191246,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:44:47.303Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7b6663084f35502ef5bd-0c9313e3088723de4b6c",
+          "file": "retry-stub.spec.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "rules.spec.ts",
+      "file": "rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 R1 money below line 74 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3942,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:47:58.561Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-c8ca15483ed04f7a7745",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-3 R1 above line 76 → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3882,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:02.508Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-647f565a3a7e5bcd9c9e",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-4 R1 CANCEL at 75 → ALERT",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3052,
+                  "error": {
+                    "message": "Error: data-status of \"[[CANCEL:75:120]] cancel fee?\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                    "stack": "Error: data-status of \"[[CANCEL:75:120]] cancel fee?\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                      "column": 57,
+                      "line": 43
+                    },
+                    "snippet": " \u001b[90m 41 |\u001b[39m     \u001b[36mconst\u001b[39m row \u001b[33m=\u001b[39m data\u001b[33m.\u001b[39mfind((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m \u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     expect(row\u001b[33m,\u001b[39m \u001b[32m`row data-item=${i + 1}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`data-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39moriginalStatus\u001b[33m,\u001b[39m \u001b[32m`data-original-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mattempts)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39munit)\u001b[33m.\u001b[39mtoBe(\u001b[32m'U1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                        "column": 57,
+                        "line": 43
+                      },
+                      "message": "Error: data-status of \"[[CANCEL:75:120]] cancel fee?\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  41 |     const row = data.find((r) => r.item === String(i + 1));\n  42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();\n> 43 |     expect(row!.status, `data-status of \"${lines[i]}\"`).toBe(expected[i]);\n     |                                                         ^\n  44 |     expect(row!.originalStatus, `data-original-status of \"${lines[i]}\"`).toBe(expected[i]);\n  45 |     expect(row!.attempts).toBe('1');\n  46 |     expect(row!.unit).toBe('U1');\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:06.394Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                    "column": 57,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-105d91e6b58cca0e9ce2",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-5 R1 PAYMENT at 75 → ALERT",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3092,
+                  "error": {
+                    "message": "Error: data-status of \"[[PAYMENT:75:120]] card declined\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                    "stack": "Error: data-status of \"[[PAYMENT:75:120]] card declined\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                      "column": 57,
+                      "line": 43
+                    },
+                    "snippet": " \u001b[90m 41 |\u001b[39m     \u001b[36mconst\u001b[39m row \u001b[33m=\u001b[39m data\u001b[33m.\u001b[39mfind((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m \u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     expect(row\u001b[33m,\u001b[39m \u001b[32m`row data-item=${i + 1}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`data-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39moriginalStatus\u001b[33m,\u001b[39m \u001b[32m`data-original-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mattempts)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39munit)\u001b[33m.\u001b[39mtoBe(\u001b[32m'U1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                        "column": 57,
+                        "line": 43
+                      },
+                      "message": "Error: data-status of \"[[PAYMENT:75:120]] card declined\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  41 |     const row = data.find((r) => r.item === String(i + 1));\n  42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();\n> 43 |     expect(row!.status, `data-status of \"${lines[i]}\"`).toBe(expected[i]);\n     |                                                         ^\n  44 |     expect(row!.originalStatus, `data-original-status of \"${lines[i]}\"`).toBe(expected[i]);\n  45 |     expect(row!.attempts).toBe('1');\n  46 |     expect(row!.unit).toBe('U1');\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:09.782Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                    "column": 57,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-1dc70a44cffbae659be6",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-6 R1 CANCEL 74 and PAYMENT 74 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5943,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:13.298Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-691c044d1b5f7d40d9ce",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-1 R2 other category below line 59 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3950,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:19.316Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4d2af05f9f29f9f8d7e7",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-2 R2 at line 60 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3958,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:23.270Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-02d1224850e66f11732a",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-3 R2 above line 61 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3947,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:27.231Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-3275204cd39ad5ac1b92",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-1 R3 reply below line 19 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2857,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:31.182Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-a67f950250642dc6a242",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 R3 reply at line 20 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2848,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:34.043Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-0c228ee3c4d71096d31f",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-3 R3 reply above line 21 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2848,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:36.893Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-87ddbddef240286a8a67",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-1 R4 L=4 help → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3903,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:39.745Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4fa313d280180e17b315",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-2 R4 L=5 helps → OK",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3132,
+                  "error": {
+                    "message": "Error: data-status of \"helps\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"INVALID\"\u001b[39m",
+                    "stack": "Error: data-status of \"helps\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"INVALID\"\u001b[39m\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                      "column": 57,
+                      "line": 43
+                    },
+                    "snippet": " \u001b[90m 41 |\u001b[39m     \u001b[36mconst\u001b[39m row \u001b[33m=\u001b[39m data\u001b[33m.\u001b[39mfind((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m \u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     expect(row\u001b[33m,\u001b[39m \u001b[32m`row data-item=${i + 1}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`data-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39moriginalStatus\u001b[33m,\u001b[39m \u001b[32m`data-original-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mattempts)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39munit)\u001b[33m.\u001b[39mtoBe(\u001b[32m'U1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                        "column": 57,
+                        "line": 43
+                      },
+                      "message": "Error: data-status of \"helps\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"INVALID\"\u001b[39m\n\n  41 |     const row = data.find((r) => r.item === String(i + 1));\n  42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();\n> 43 |     expect(row!.status, `data-status of \"${lines[i]}\"`).toBe(expected[i]);\n     |                                                         ^\n  44 |     expect(row!.originalStatus, `data-original-status of \"${lines[i]}\"`).toBe(expected[i]);\n  45 |     expect(row!.attempts).toBe('1');\n  46 |     expect(row!.unit).toBe('U1');\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:43.651Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R4-2-R4-L-5-helps-→-OK\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R4-2-R4-L-5-helps-→-OK\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                    "column": 57,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-e02b5ccdce16b68d972c",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-3 R4 L=6 help!! → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3937,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:47.098Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-ccbc449986d76f9ae62e",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-5 R4 trims spaces and ignores prefix in L",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3090,
+                  "error": {
+                    "message": "Error: data-status of \"[[REFUND:90:120]]  helps \"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"INVALID\"\u001b[39m",
+                    "stack": "Error: data-status of \"[[REFUND:90:120]]  helps \"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"INVALID\"\u001b[39m\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                      "column": 57,
+                      "line": 43
+                    },
+                    "snippet": " \u001b[90m 41 |\u001b[39m     \u001b[36mconst\u001b[39m row \u001b[33m=\u001b[39m data\u001b[33m.\u001b[39mfind((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m \u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     expect(row\u001b[33m,\u001b[39m \u001b[32m`row data-item=${i + 1}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`data-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39moriginalStatus\u001b[33m,\u001b[39m \u001b[32m`data-original-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mattempts)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39munit)\u001b[33m.\u001b[39mtoBe(\u001b[32m'U1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                        "column": 57,
+                        "line": 43
+                      },
+                      "message": "Error: data-status of \"[[REFUND:90:120]]  helps \"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"INVALID\"\u001b[39m\n\n  41 |     const row = data.find((r) => r.item === String(i + 1));\n  42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();\n> 43 |     expect(row!.status, `data-status of \"${lines[i]}\"`).toBe(expected[i]);\n     |                                                         ^\n  44 |     expect(row!.originalStatus, `data-original-status of \"${lines[i]}\"`).toBe(expected[i]);\n  45 |     expect(row!.attempts).toBe('1');\n  46 |     expect(row!.unit).toBe('U1');\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:53:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:51.110Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                    "column": 57,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-272f31b963710bc4e742",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-1 G7 R1+R3 → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2859,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:54.511Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-bfe6258a6d22c707c7db",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-2 G7 R1+R4 → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3826,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:48:57.445Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4228c2569c465def7163",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-3 G7 R2+R3 → WARN and R4+R3 → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2847,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:01.275Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-8f3e060c7573ec3862ad",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-2 R1 at line 75 → ALERT and answer conversion",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3070,
+                  "error": {
+                    "message": "Error: data-status of \"[[REFUND:75:120]] refund please\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                    "stack": "Error: data-status of \"[[REFUND:75:120]] refund please\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:58:3",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                      "column": 57,
+                      "line": 43
+                    },
+                    "snippet": " \u001b[90m 41 |\u001b[39m     \u001b[36mconst\u001b[39m row \u001b[33m=\u001b[39m data\u001b[33m.\u001b[39mfind((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mitem \u001b[33m===\u001b[39m \u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     expect(row\u001b[33m,\u001b[39m \u001b[32m`row data-item=${i + 1}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mstatus\u001b[33m,\u001b[39m \u001b[32m`data-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39moriginalStatus\u001b[33m,\u001b[39m \u001b[32m`data-original-status of \"${lines[i]}\"`\u001b[39m)\u001b[33m.\u001b[39mtoBe(expected[i])\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mattempts)\u001b[33m.\u001b[39mtoBe(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     expect(row\u001b[33m!\u001b[39m\u001b[33m.\u001b[39munit)\u001b[33m.\u001b[39mtoBe(\u001b[32m'U1'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                        "column": 57,
+                        "line": 43
+                      },
+                      "message": "Error: data-status of \"[[REFUND:75:120]] refund please\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  41 |     const row = data.find((r) => r.item === String(i + 1));\n  42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();\n> 43 |     expect(row!.status, `data-status of \"${lines[i]}\"`).toBe(expected[i]);\n     |                                                         ^\n  44 |     expect(row!.originalStatus, `data-original-status of \"${lines[i]}\"`).toBe(expected[i]);\n  45 |     expect(row!.attempts).toBe('1');\n  46 |     expect(row!.unit).toBe('U1');\n    at submitAndCheck (D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:43:57)\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts:58:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:04.125Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-bughunt\\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\rules.spec.ts",
+                    "column": 57,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-87e668c43ed56196d641",
+          "file": "rules.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "TC-R4-4 R4 category outside the 11 → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4766,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:07.515Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-e2a77b30707b80478e04",
+          "file": "rules.spec.ts",
+          "line": 69,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "sse.spec.ts",
+      "file": "sse.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SSE-1 reply-draft streams chunk by chunk with data-ttft-ms",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [
+                {
+                  "type": "lens",
+                  "description": "[[10,\"PROCESSING\"],[20,\"PROCESSING\"],[30,\"PROCESSING\"],[40,\"PROCESSING\"],[50,\"PROCESSING\"],[60,\"PROCESSING\"],[70,\"PROCESSING\"],[80,\"PROCESSING\"],[90,\"PROCESSING\"],[100,\"PROCESSING\"],[110,\"PROCESSING\"],[120,\"PROCESSING\"]]"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3888,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:12.358Z",
+                  "annotations": [
+                    {
+                      "type": "lens",
+                      "description": "[[10,\"PROCESSING\"],[20,\"PROCESSING\"],[30,\"PROCESSING\"],[40,\"PROCESSING\"],[50,\"PROCESSING\"],[60,\"PROCESSING\"],[70,\"PROCESSING\"],[80,\"PROCESSING\"],[90,\"PROCESSING\"],[100,\"PROCESSING\"],[110,\"PROCESSING\"],[120,\"PROCESSING\"]]"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "10e3428b72c6b6a84968-5d74f81a2a2193974811",
+          "file": "sse.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "submit-validation.spec.ts",
+      "file": "submit-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G1-1 G1 empty batch (0) and 31 items are rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1262,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:16.254Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-d94e09323c592814a903",
+          "file": "submit-validation.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-2 G1 29 and 30 items are accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1908,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:17.520Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-fdebe88c391ba5763f47",
+          "file": "submit-validation.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-1 G2 lengths 1 · 2 · 499 · 500 are accepted (prefix not counted)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4092,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:19.433Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-a985fd0eada32c64052b",
+          "file": "submit-validation.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-2 G2 501 characters reject the whole batch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1119,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:23.528Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-8349f0194af05cedbf6a",
+          "file": "submit-validation.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-3 G2 zero-length lines rejected · trailing newline ignored",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2636,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:24.650Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-dc75ae91101808296211",
+          "file": "submit-validation.spec.ts",
+          "line": 94,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-4 G2 counts Unicode code points (Thai · emoji)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2490,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:27.289Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-a836f82190c9e11c3df6",
+          "file": "submit-validation.spec.ts",
+          "line": 110,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-1 G3 urgent batch of 4 is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1846,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:29.783Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-0a56bc673f7d3b487b7a",
+          "file": "submit-validation.spec.ts",
+          "line": 125,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-2 G3 urgent batch of 5 is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1827,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:31.633Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-e2ccf7435ae946dc43c3",
+          "file": "submit-validation.spec.ts",
+          "line": 137,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-3 G3 urgent batch of 6 rejected · same 6 as normal accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2011,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:33.463Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-efe3e7ff5549162de4e6",
+          "file": "submit-validation.spec.ts",
+          "line": 149,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "system.spec.ts",
+      "file": "system.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SYS-1 two upstreams share load · request id and upstream match nginx log · 30 items within 60 s",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9374,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:35.482Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "19fec53437319cd87246-a4df621255b43cd71ea8",
+          "file": "system.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-3 health · both test APIs need the key · NGINX key · key not in browser bundle",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5653,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:44.861Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "19fec53437319cd87246-2e902d0e2be5ad5c4527",
+          "file": "system.spec.ts",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-2 failover: mock-ai-1 stopped → 20 items, none ERROR (V16)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26081,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:49:50.518Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "19fec53437319cd87246-5984398fe3219039ac26",
+          "file": "system.spec.ts",
+          "line": 80,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-18T10:41:20.131Z",
+    "duration": 538881.889,
+    "expected": 49,
+    "skipped": 0,
+    "unexpected": 12,
+    "flaky": 0
+  }
+}

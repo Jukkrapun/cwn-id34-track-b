@@ -1,0 +1,5 @@
+# TC-G5-3: mock mode, upstream = stub-ai
+services:
+  web:
+    environment:
+      AI_BASE_URL: http://stub-ai:8090

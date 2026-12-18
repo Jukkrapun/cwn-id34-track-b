@@ -1,0 +1,2744 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\JukkrapunMaikam\\AppData\\Local\\nvm\\v24.22.1\\node.exe",
+      "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\playwright.config.ts",
+    "rootDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-b/hw/test/e2e/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\global-setup.ts",
+    "globalTeardown": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\helpers\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-b/hw/test/.work/results-d4",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-b/hw/test/e2e/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs",
+        "snapshotDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 540
+          },
+          "video": {
+            "mode": "on",
+            "size": {
+              "width": 960,
+              "height": 540
+            }
+          },
+          "screenshot": "off",
+          "trace": "off",
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\evidence\\results-d4.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\evidence\\junit-d4.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "access.spec.ts",
+      "file": "access.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-LOGIN-1 four accounts log in · wrong password rejected · no-prefix line is OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4670,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:28:44.891Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\access-TC-LOGIN-1-four-acc-f24d8-cted-·-no-prefix-line-is-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-a66d37691c9fa9b0b6f6",
+          "file": "access.spec.ts",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-1 G12 submitter sees own unit only (incl. SSE) · reviewer sees all",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4772,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:28:49.642Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-extra-1",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\access-TC-G12-1-G12-submit-cab56-ncl-SSE-·-reviewer-sees-all\\attachments\\video-extra-1-0f94352903df856305da7e09a046818d92594782.webm"
+                    },
+                    {
+                      "name": "video-extra-2",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\access-TC-G12-1-G12-submit-cab56-ncl-SSE-·-reviewer-sees-all\\attachments\\video-extra-2-8507d3c1aa13ad40bf104b85522d4c613d009916.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\access-TC-G12-1-G12-submit-cab56-ncl-SSE-·-reviewer-sees-all\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-62be3137c2d23d567f1a",
+          "file": "access.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-2 G12 admin sees only /telemetry and no customer text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2605,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:28:54.418Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\access-TC-G12-2-G12-admin--46b6e-emetry-and-no-customer-text\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-c2297334023126e9cf8b",
+          "file": "access.spec.ts",
+          "line": 77,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-3 G12 anonymous · submitter · reviewer cannot exceed their rights",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2909,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:28:57.027Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\access-TC-G12-3-G12-anonym-6239c--cannot-exceed-their-rights\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9e7a053a61b60e2af93d-2a4d93cd0ae1ab03af30",
+          "file": "access.spec.ts",
+          "line": 95,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "capacity.spec.ts",
+      "file": "capacity.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-1 G6 P+n = 199 and 200 are accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2515,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:28:59.945Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-extra-1",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\\attachments\\video-extra-1-e6adc15ef3477be9cb07850a769eebe1bd9a2db0.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-e44909f09d210246439e",
+          "file": "capacity.spec.ts",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-2 G6 P=200 counting PROCESSING and both units → 429 Retry-After 60 · urgent accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:02.464Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-extra-1",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\\attachments\\video-extra-1-cba34f489ccefa90b7f38a5f9ea2966afdcf6ad3.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-d9a44639bee426b140e3",
+          "file": "capacity.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-3 G6 urgent batch accepted when queue is full (QUEUED only) and not counted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2255,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:24.027Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-13c17f712c91919936f5",
+          "file": "capacity.spec.ts",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-4 G6 Retry-After formula at rounding edges (201 · 208 · 209 · 230)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2603,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:26.286Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65b6a4de6fbf056e5da4-b8c19da38a3aff056e80",
+          "file": "capacity.spec.ts",
+          "line": 86,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "dashboard.spec.ts",
+      "file": "dashboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-DASH-1 Live Training Dashboard shows 4 panels at 1280×720",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2999,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:28.896Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\dashboard-TC-DASH-1-Live-T-cc480--shows-4-panels-at-1280×720\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "90cda532ab82d274b30b-c652a700293b2bd93a19",
+          "file": "dashboard.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "dispatcher-order.spec.ts",
+      "file": "dispatcher-order.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G4-1 G4 no more than 4 urgent in a row while normal waits (V9)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7744,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:31.903Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\dispatcher-order-TC-G4-1-G-59113--row-while-normal-waits-V9-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-77a6be585fbb4d73e612",
+          "file": "dispatcher-order.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-2 G4 no normal waiting → urgent unlimited in a row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6066,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:39.650Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\dispatcher-order-TC-G4-2-G-661f3-→-urgent-unlimited-in-a-row\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-6214a87c01688851fcaa",
+          "file": "dispatcher-order.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-3 G4 three urgent in a row (below line)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4558,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:45.719Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\dispatcher-order-TC-G4-3-G-9e183-urgent-in-a-row-below-line-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-f41cfcd2825164f20674",
+          "file": "dispatcher-order.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-4 G4 exactly four urgent then fifth waits for one normal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4523,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:50.282Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\dispatcher-order-TC-G4-4-G-97b1c--fifth-waits-for-one-normal\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de406b5e8c399a3bdd13-3c26d8fd07f8063365a5",
+          "file": "dispatcher-order.spec.ts",
+          "line": 48,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "mode-switch.spec.ts",
+      "file": "mode-switch.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SYS-4 FR-20 switch AI_MODE · AI_BASE_URL · AI_API_KEY by env · test API off gives 404",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 480000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 57598,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:29:54.814Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\mode-switch-TC-SYS-4-FR-20-6f2d5-nv-·-test-API-off-gives-404\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d407bf750cc1092428b-a376b2653b83c95dc416",
+          "file": "mode-switch.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "override.spec.ts",
+      "file": "override.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G8-1 G8 reason of 9 characters (also with outer spaces) is rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3947,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:30:52.420Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\override-TC-G8-1-G8-reason-e7c65-th-outer-spaces-is-rejected\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-c30c6de72b936ac72d21",
+          "file": "override.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-2 G8 reason of 10 characters accepted · original label and history kept",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3583,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:30:56.371Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\override-TC-G8-2-G8-reason-7428c-inal-label-and-history-kept\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-f85a0630cba6c829f275",
+          "file": "override.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-3 G8 reason of 11 characters (English and Thai) accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5442,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:30:59.957Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\override-TC-G8-3-G8-reason-9600f-s-English-and-Thai-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-2f6b08bb18bd6f552db0",
+          "file": "override.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-4 G8 roles and non-overridable statuses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3990,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:31:05.402Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\override-TC-G8-4-G8-roles-and-non-overridable-statuses\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d31ac5f25f02774c0bc4-7eb1757fe09e42a902e5",
+          "file": "override.spec.ts",
+          "line": 75,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "report.spec.ts",
+      "file": "report.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G9-1 G9 rate 60.0 excludes INVALID · G10 equal is not red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3801,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:31:09.400Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\report-TC-G9-1-G9-rate-60--4e0a7-ALID-·-G10-equal-is-not-red\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-a4755e65790fe26155db",
+          "file": "report.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-2 G9 uses status after override",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3878,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:31:13.205Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\report-TC-G9-2-G9-uses-status-after-override\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-75b4f8ff36ad20ed896b",
+          "file": "report.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-3 G9 round half up per unit (6.25 → 6.3 · 66.67 → 66.7)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7106,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:31:17.086Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\report-TC-G9-3-G9-round-ha-69a4b--6-25-→-6-3-·-66-67-→-66-7-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-bb0bc6c7f6d9698433b2",
+          "file": "report.spec.ts",
+          "line": 60,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-1 G10 59.9 is red · 60.1 is not red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 56575,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:31:24.195Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-11281ef6eacf3546e511",
+          "file": "report.spec.ts",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-2 G10 colour after rounding: 59.95 → 60.0 not red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 76360,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:32:20.774Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-d28dd9394865e0b926e4",
+          "file": "report.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "TC-G11-1 G11 CSV columns and values match report-row · NA · selected date used",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5664,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:33:37.137Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\report-TC-G11-1-G11-CSV-co-80b20-w-·-NA-·-selected-date-used\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de0b0b91aa0163f47401-234f6137f1ef16babcce",
+          "file": "report.spec.ts",
+          "line": 96,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "results-page.spec.ts",
+      "file": "results-page.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-UI-1 results page shows 300 rows newest first and filters by status",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 61571,
+                  "error": {
+                    "message": "Error: FR-24 status filter control on /results\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - FR-24 status filter control on /results locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first()\u001b[22m\n",
+                    "stack": "Error: FR-24 status filter control on /results\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - FR-24 status filter control on /results locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first()\u001b[22m\n\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts:23:75",
+                    "location": {
+                      "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts",
+                      "column": 75,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m   \u001b[90m// FR-24: a status filter (ALERT · WARN · all) must exist on /results\u001b[39m\n \u001b[90m 22 |\u001b[39m   \u001b[36mconst\u001b[39m filter \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'main select, [data-testid*=filter], [role=radiogroup], [role=tablist]'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m expect(filter\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'FR-24 status filter control on /results'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m   \u001b[36mconst\u001b[39m sel \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'main select'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m   \u001b[36mawait\u001b[39m sel\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[32m'ALERT'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=result-row]:visible'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m50\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts",
+                        "column": 75,
+                        "line": 23
+                      },
+                      "message": "Error: FR-24 status filter control on /results\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - FR-24 status filter control on /results locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]').first()\u001b[22m\n\n\n  21 |   // FR-24: a status filter (ALERT · WARN · all) must exist on /results\n  22 |   const filter = page.locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]');\n> 23 |   await expect(filter.first(), 'FR-24 status filter control on /results').toBeVisible({ timeout: 5000 });\n     |                                                                           ^\n  24 |   const sel = page.locator('main select').first();\n  25 |   await sel.selectOption({ label: 'ALERT' });\n  26 |   await expect(page.locator('[data-testid=result-row]:visible')).toHaveCount(50);\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts:23:75"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:33:42.808Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\e2e\\specs\\results-page.spec.ts",
+                    "column": 75,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8a0374738e7cf4cebcab-c867380f3cbd9158a8a0",
+          "file": "results-page.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "retry.spec.ts",
+      "file": "retry.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G5-1 G5 V10 mix in one batch: fail2 → OK/3 · poison → ERROR/3 · plain → OK/1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13290,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:34:44.719Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\retry-TC-G5-1-G5-V10-mix-i-49891-on-→-ERROR-3-·-plain-→-OK-1\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d4db9983fd58b264f38-1b2b4d4ae4ae211cf12a",
+          "file": "retry.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 resubmit urgent ERROR item keeps urgent flag · new batch · own unit only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7128,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:34:58.091Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\retry-TC-G5-2-resubmit-urg-74251-·-new-batch-·-own-unit-only\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d4db9983fd58b264f38-16568deddaa4f246b756",
+          "file": "retry.spec.ts",
+          "line": 39,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "retry-stub.spec.ts",
+      "file": "retry-stub.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G5-3 G5 stream broken · bad JSON · 58 s OK · 62 s timeout via stub upstream",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 480000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 191776,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:35:05.228Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\retry-stub-TC-G5-3-G5-stre-83544-s-timeout-via-stub-upstream\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7b6663084f35502ef5bd-0c9313e3088723de4b6c",
+          "file": "retry-stub.spec.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "rules.spec.ts",
+      "file": "rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 R1 money below line 74 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4088,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:17.013Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R1-1-R1-money-below-line-74-→-WARN\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-c8ca15483ed04f7a7745",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-3 R1 above line 76 → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3982,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:21.104Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R1-3-R1-above-line-76-→-ALERT\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-647f565a3a7e5bcd9c9e",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-4 R1 CANCEL at 75 → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4108,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:25.089Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-105d91e6b58cca0e9ce2",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-5 R1 PAYMENT at 75 → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3937,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:29.200Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-1dc70a44cffbae659be6",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-6 R1 CANCEL 74 and PAYMENT 74 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3993,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:33.140Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R1-6-R1-CANCEL-74-and-PAYMENT-74-→-WARN\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-691c044d1b5f7d40d9ce",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-1 R2 other category below line 59 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3911,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:37.136Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R2-1-R2-other-category-below-line-59-→-WARN\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4d2af05f9f29f9f8d7e7",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-2 R2 at line 60 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3942,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:41.051Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R2-2-R2-at-line-60-→-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-02d1224850e66f11732a",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-3 R2 above line 61 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3956,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:44.996Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R2-3-R2-above-line-61-→-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-3275204cd39ad5ac1b92",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-1 R3 reply below line 19 → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2841,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:48.955Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R3-1-R3-reply-below-line-19-→-WARN\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-a67f950250642dc6a242",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 R3 reply at line 20 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2916,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:51.798Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R3-2-R3-reply-at-line-20-→-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-0c228ee3c4d71096d31f",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-3 R3 reply above line 21 → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2924,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:54.717Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R3-3-R3-reply-above-line-21-→-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-87ddbddef240286a8a67",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-1 R4 L=4 help → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3932,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:38:57.644Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R4-1-R4-L-4-help-→-INVALID\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4fa313d280180e17b315",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-2 R4 L=5 helps → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3924,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:01.579Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R4-2-R4-L-5-helps-→-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-e02b5ccdce16b68d972c",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-3 R4 L=6 help!! → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3951,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:05.506Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R4-3-R4-L-6-help-→-OK\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-ccbc449986d76f9ae62e",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-5 R4 trims spaces and ignores prefix in L",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3962,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:09.459Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-272f31b963710bc4e742",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-1 G7 R1+R3 → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4001,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:13.424Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-PRI-1-G7-R1-R3-→-ALERT\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-bfe6258a6d22c707c7db",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-2 G7 R1+R4 → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5015,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:17.427Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-PRI-2-G7-R1-R4-→-INVALID\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4228c2569c465def7163",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-3 G7 R2+R3 → WARN and R4+R3 → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3047,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:22.445Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-PRI-3-G7-R2-R3-→-WARN-and-R4-R3-→-INVALID\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-8f3e060c7573ec3862ad",
+          "file": "rules.spec.ts",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-2 R1 at line 75 → ALERT and answer conversion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5026,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:25.495Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-87e668c43ed56196d641",
+          "file": "rules.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "TC-R4-4 R4 category outside the 11 → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4945,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:30.523Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\rules-TC-R4-4-R4-category-outside-the-11-→-INVALID\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-e2a77b30707b80478e04",
+          "file": "rules.spec.ts",
+          "line": 69,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "sse.spec.ts",
+      "file": "sse.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SSE-1 reply-draft streams chunk by chunk with data-ttft-ms",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [
+                {
+                  "type": "lens",
+                  "description": "[[10,\"PROCESSING\"],[20,\"PROCESSING\"],[30,\"PROCESSING\"],[40,\"PROCESSING\"],[50,\"PROCESSING\"],[60,\"PROCESSING\"],[70,\"PROCESSING\"],[80,\"PROCESSING\"],[90,\"PROCESSING\"],[100,\"PROCESSING\"],[110,\"PROCESSING\"],[120,\"PROCESSING\"]]"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4026,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:35.475Z",
+                  "annotations": [
+                    {
+                      "type": "lens",
+                      "description": "[[10,\"PROCESSING\"],[20,\"PROCESSING\"],[30,\"PROCESSING\"],[40,\"PROCESSING\"],[50,\"PROCESSING\"],[60,\"PROCESSING\"],[70,\"PROCESSING\"],[80,\"PROCESSING\"],[90,\"PROCESSING\"],[100,\"PROCESSING\"],[110,\"PROCESSING\"],[120,\"PROCESSING\"]]"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\sse-TC-SSE-1-reply-draft-s-89e1e--by-chunk-with-data-ttft-ms\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "10e3428b72c6b6a84968-5d74f81a2a2193974811",
+          "file": "sse.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "submit-validation.spec.ts",
+      "file": "submit-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G1-1 G1 empty batch (0) and 31 items are rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1339,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:39.509Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G1-1--43bad-0-and-31-items-are-rejected\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-d94e09323c592814a903",
+          "file": "submit-validation.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-2 G1 29 and 30 items are accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:40.850Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G1-2-G1-29-and-30-items-are-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-fdebe88c391ba5763f47",
+          "file": "submit-validation.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-1 G2 lengths 1 · 2 · 499 · 500 are accepted (prefix not counted)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4258,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:43.091Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G2-1--cc0b4-ccepted-prefix-not-counted-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-a985fd0eada32c64052b",
+          "file": "submit-validation.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-2 G2 501 characters reject the whole batch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1333,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:47.352Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G2-2--e931d-ters-reject-the-whole-batch\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-8349f0194af05cedbf6a",
+          "file": "submit-validation.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-3 G2 zero-length lines rejected · trailing newline ignored",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3276,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:48.688Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G2-3--04b1a--·-trailing-newline-ignored\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-dc75ae91101808296211",
+          "file": "submit-validation.spec.ts",
+          "line": 94,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-4 G2 counts Unicode code points (Thai · emoji)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:51.967Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G2-4--7d35d-e-code-points-Thai-·-emoji-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-a836f82190c9e11c3df6",
+          "file": "submit-validation.spec.ts",
+          "line": 110,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-1 G3 urgent batch of 4 is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1861,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:54.586Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G3-1-G3-urgent-batch-of-4-is-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-0a56bc673f7d3b487b7a",
+          "file": "submit-validation.spec.ts",
+          "line": 125,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-2 G3 urgent batch of 5 is accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1849,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:56.449Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G3-2-G3-urgent-batch-of-5-is-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-e2ccf7435ae946dc43c3",
+          "file": "submit-validation.spec.ts",
+          "line": 137,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-3 G3 urgent batch of 6 rejected · same 6 as normal accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2022,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:39:58.301Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\submit-validation-TC-G3-3--bbaed-·-same-6-as-normal-accepted\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce684331b3654951d89b-efe3e7ff5549162de4e6",
+          "file": "submit-validation.spec.ts",
+          "line": 149,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "system.spec.ts",
+      "file": "system.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SYS-1 two upstreams share load · request id and upstream match nginx log · 30 items within 60 s",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9685,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:40:00.332Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-extra-1",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\system-TC-SYS-1-two-upstre-48cdd--log-·-30-items-within-60-s\\attachments\\video-extra-1-1329822e8e09e1e2cb1b1c07ba492389204ff6c8.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\system-TC-SYS-1-two-upstre-48cdd--log-·-30-items-within-60-s\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "19fec53437319cd87246-a4df621255b43cd71ea8",
+          "file": "system.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-3 health · both test APIs need the key · NGINX key · key not in browser bundle",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5146,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:40:10.019Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\system-TC-SYS-3-health-·-b-4301a-·-key-not-in-browser-bundle\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "19fec53437319cd87246-2e902d0e2be5ad5c4527",
+          "file": "system.spec.ts",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "TC-SYS-2 failover: mock-ai-1 stopped → 20 items, none ERROR (V16)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26633,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T10:40:15.168Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-extra-1",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\system-TC-SYS-2-failover-m-a5804--→-20-items-none-ERROR-V16-\\attachments\\video-extra-1-cf70c4cfc43e4c17e7816a522de43d70fb6973cb.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-b\\hw\\test\\.work\\results-d4\\system-TC-SYS-2-failover-m-a5804--→-20-items-none-ERROR-V16-\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "19fec53437319cd87246-5984398fe3219039ac26",
+          "file": "system.spec.ts",
+          "line": 80,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-18T10:28:40.911Z",
+    "duration": 723286.175,
+    "expected": 60,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

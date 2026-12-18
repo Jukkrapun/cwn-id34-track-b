@@ -1,0 +1,5 @@
+# TC-SYS-4 phase c: wrong key for NGINX
+services:
+  web:
+    environment:
+      AI_API_KEY: wrong-key

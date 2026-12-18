@@ -1,0 +1,551 @@
+<testsuites id="" name="" tests="61" failures="6" skipped="0" errors="6" time="538.881889">
+<testsuite name="access.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="4" failures="0" skipped="0" time="13.808" errors="0">
+<testcase name="TC-LOGIN-1 four accounts log in · wrong password rejected · no-prefix line is OK" classname="access.spec.ts" time="4.313">
+</testcase>
+<testcase name="TC-G12-1 G12 submitter sees own unit only (incl. SSE) · reviewer sees all" classname="access.spec.ts" time="4.311">
+</testcase>
+<testcase name="TC-G12-2 G12 admin sees only /telemetry and no customer text" classname="access.spec.ts" time="2.497">
+</testcase>
+<testcase name="TC-G12-3 G12 anonymous · submitter · reviewer cannot exceed their rights" classname="access.spec.ts" time="2.687">
+</testcase>
+</testsuite>
+<testsuite name="capacity.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="4" failures="1" skipped="0" time="28.812" errors="3">
+<testcase name="TC-G6-1 G6 P+n = 199 and 200 are accepted" classname="capacity.spec.ts" time="1.652">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\test-failed-2.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  capacity.spec.ts:8:1 › TC-G6-1 G6 P+n = 199 and 200 are accepted ─────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 201
+    Received: 429
+
+      19 |   await expect(admin.getByTestId('telemetry-pending')).toHaveText('199');
+      20 |   const b = await uiSubmit(page, Q(1, 'last'));
+    > 21 |   expect(b.status).toBe(201);
+         |                    ^
+      22 |   expect(b.body.items).toBe(1);
+      23 |   await admin.reload();
+      24 |   await expect(admin.getByTestId('telemetry-pending')).toHaveText('200');
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\capacity.spec.ts:21:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\capacity-TC-G6-1-G6-P-n-199-and-200-are-accepted\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="TC-G6-2 G6 P=200 counting PROCESSING and both units → 429 Retry-After 60 · urgent accepted" classname="capacity.spec.ts" time="23.481">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\error-context.md]]
+]]>
+</system-out>
+<error message="fillQueue → 429" type="Error">
+<![CDATA[  capacity.spec.ts:29:1 › TC-G6-2 G6 P=200 counting PROCESSING and both units → 429 Retry-After 60 · urgent accepted 
+
+    Error: fillQueue → 429
+
+       at ..\helpers\api.ts:145
+
+      143 |     const lines = Array.from({ length: size }, (_, k) => `[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`);
+      144 |     const r = await submitApi(ctx, lines);
+    > 145 |     if (r.status !== 201) throw new Error(`fillQueue → ${r.status}`);
+          |                                 ^
+      146 |     n += size;
+      147 |   }
+      148 | }
+        at fillQueue (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\helpers\api.ts:145:33)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\capacity.spec.ts:41:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\capacity-TC-G6-2-G6-P-200--68fb2--After-60-·-urgent-accepted\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="TC-G6-3 G6 urgent batch accepted when queue is full (QUEUED only) and not counted" classname="capacity.spec.ts" time="1.858">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\error-context.md]]
+]]>
+</system-out>
+<error message="fillQueue → 429" type="Error">
+<![CDATA[  capacity.spec.ts:67:1 › TC-G6-3 G6 urgent batch accepted when queue is full (QUEUED only) and not counted 
+
+    Error: fillQueue → 429
+
+       at ..\helpers\api.ts:145
+
+      143 |     const lines = Array.from({ length: size }, (_, k) => `[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`);
+      144 |     const r = await submitApi(ctx, lines);
+    > 145 |     if (r.status !== 201) throw new Error(`fillQueue → ${r.status}`);
+          |                                 ^
+      146 |     n += size;
+      147 |   }
+      148 | }
+        at fillQueue (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\helpers\api.ts:145:33)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\capacity.spec.ts:70:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\capacity-TC-G6-3-G6-urgent-f21e4-QUEUED-only-and-not-counted\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="TC-G6-4 G6 Retry-After formula at rounding edges (201 · 208 · 209 · 230)" classname="capacity.spec.ts" time="1.821">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\error-context.md]]
+]]>
+</system-out>
+<error message="fillQueue → 429" type="Error">
+<![CDATA[  capacity.spec.ts:86:1 › TC-G6-4 G6 Retry-After formula at rounding edges (201 · 208 · 209 · 230) ─
+
+    Error: fillQueue → 429
+
+       at ..\helpers\api.ts:145
+
+      143 |     const lines = Array.from({ length: size }, (_, k) => `[[ORDER:90:120]] ${prefix} ${String(n + k + 1).padStart(3, '0')}`);
+      144 |     const r = await submitApi(ctx, lines);
+    > 145 |     if (r.status !== 201) throw new Error(`fillQueue → ${r.status}`);
+          |                                 ^
+      146 |     n += size;
+      147 |   }
+      148 | }
+        at fillQueue (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\helpers\api.ts:145:33)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\capacity.spec.ts:89:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\capacity-TC-G6-4-G6-Retry--bfabe-dges-201-·-208-·-209-·-230-\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="dashboard.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="1" failures="0" skipped="0" time="3.953" errors="0">
+<testcase name="TC-DASH-1 Live Training Dashboard shows 4 panels at 1280×720" classname="dashboard.spec.ts" time="3.953">
+</testcase>
+</testsuite>
+<testsuite name="dispatcher-order.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="4" failures="0" skipped="0" time="21.573" errors="0">
+<testcase name="TC-G4-1 G4 no more than 4 urgent in a row while normal waits (V9)" classname="dispatcher-order.spec.ts" time="7.351">
+</testcase>
+<testcase name="TC-G4-2 G4 no normal waiting → urgent unlimited in a row" classname="dispatcher-order.spec.ts" time="5.791">
+</testcase>
+<testcase name="TC-G4-3 G4 three urgent in a row (below line)" classname="dispatcher-order.spec.ts" time="4.197">
+</testcase>
+<testcase name="TC-G4-4 G4 exactly four urgent then fifth waits for one normal" classname="dispatcher-order.spec.ts" time="4.234">
+</testcase>
+</testsuite>
+<testsuite name="mode-switch.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="1" failures="0" skipped="0" time="49.693" errors="0">
+<testcase name="TC-SYS-4 FR-20 switch AI_MODE · AI_BASE_URL · AI_API_KEY by env · test API off gives 404" classname="mode-switch.spec.ts" time="49.693">
+</testcase>
+</testsuite>
+<testsuite name="override.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="4" failures="0" skipped="0" time="16.964" errors="0">
+<testcase name="TC-G8-1 G8 reason of 9 characters (also with outer spaces) is rejected" classname="override.spec.ts" time="3.754">
+</testcase>
+<testcase name="TC-G8-2 G8 reason of 10 characters accepted · original label and history kept" classname="override.spec.ts" time="3.537">
+</testcase>
+<testcase name="TC-G8-3 G8 reason of 11 characters (English and Thai) accepted" classname="override.spec.ts" time="5.256">
+</testcase>
+<testcase name="TC-G8-4 G8 roles and non-overridable statuses" classname="override.spec.ts" time="4.417">
+</testcase>
+</testsuite>
+<testsuite name="report.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="6" failures="0" skipped="0" time="36.668" errors="2">
+<testcase name="TC-G9-1 G9 rate 60.0 excludes INVALID · G10 equal is not red" classname="report.spec.ts" time="3.693">
+</testcase>
+<testcase name="TC-G9-2 G9 uses status after override" classname="report.spec.ts" time="4.146">
+</testcase>
+<testcase name="TC-G9-3 G9 round half up per unit (6.25 → 6.3 · 66.67 → 66.7)" classname="report.spec.ts" time="7.029">
+</testcase>
+<testcase name="TC-G10-1 G10 59.9 is red · 60.1 is not red" classname="report.spec.ts" time="4.11">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\error-context.md]]
+]]>
+</system-out>
+<error message="seed batch → 429 {&quot;error&quot;:&quot;คิวเต็ม ลองใหม่อีก 1 นาที&quot;,&quot;code&quot;:&quot;queue_full&quot;,&quot;rule&quot;:&quot;G6&quot;,&quot;retry_after&quot;:60}" type="Error">
+<![CDATA[  report.spec.ts:72:1 › TC-G10-1 G10 59.9 is red · 60.1 is not red ─────────────────────────────────
+
+    Error: seed batch → 429 {"error":"คิวเต็ม ลองใหม่อีก 1 นาที","code":"queue_full","rule":"G6","retry_after":60}
+
+       at ..\helpers\api.ts:134
+
+      132 |     }
+      133 |     const r = await submitApi(ctx, chunk);
+    > 134 |     if (r.status !== 201) throw new Error(`seed batch → ${r.status} ${JSON.stringify(r.body)}`);
+          |                                 ^
+      135 |   }
+      136 | }
+      137 |
+        at seed (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\helpers\api.ts:134:33)
+        at seedFor (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\report.spec.ts:12:3)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\report.spec.ts:76:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\report-TC-G10-1-G10-59-9-is-red-·-60-1-is-not-red\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="TC-G10-2 G10 colour after rounding: 59.95 → 60.0 not red" classname="report.spec.ts" time="10.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\error-context.md]]
+]]>
+</system-out>
+<error message="seed batch → 429 {&quot;error&quot;:&quot;คิวเต็ม ลองใหม่อีก 1 นาที&quot;,&quot;code&quot;:&quot;queue_full&quot;,&quot;rule&quot;:&quot;G6&quot;,&quot;retry_after&quot;:60}" type="Error">
+<![CDATA[  report.spec.ts:85:1 › TC-G10-2 G10 colour after rounding: 59.95 → 60.0 not red ───────────────────
+
+    Error: seed batch → 429 {"error":"คิวเต็ม ลองใหม่อีก 1 นาที","code":"queue_full","rule":"G6","retry_after":60}
+
+       at ..\helpers\api.ts:134
+
+      132 |     }
+      133 |     const r = await submitApi(ctx, chunk);
+    > 134 |     if (r.status !== 201) throw new Error(`seed batch → ${r.status} ${JSON.stringify(r.body)}`);
+          |                                 ^
+      135 |   }
+      136 | }
+      137 |
+        at seed (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\helpers\api.ts:134:33)
+        at seedFor (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\report.spec.ts:12:3)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\report.spec.ts:88:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\report-TC-G10-2-G10-colour-8057f-unding-59-95-→-60-0-not-red\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="TC-G11-1 G11 CSV columns and values match report-row · NA · selected date used" classname="report.spec.ts" time="7.689">
+</testcase>
+</testsuite>
+<testsuite name="results-page.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="1" failures="0" skipped="0" time="9.828" errors="1">
+<testcase name="TC-UI-1 results page shows 300 rows newest first and filters by status" classname="results-page.spec.ts" time="9.828">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\error-context.md]]
+]]>
+</system-out>
+<error message="seed batch → 429 {&quot;error&quot;:&quot;คิวเต็ม ลองใหม่อีก 1 นาที&quot;,&quot;code&quot;:&quot;queue_full&quot;,&quot;rule&quot;:&quot;G6&quot;,&quot;retry_after&quot;:60}" type="Error">
+<![CDATA[  results-page.spec.ts:5:1 › TC-UI-1 results page shows 300 rows newest first and filters by status 
+
+    Error: seed batch → 429 {"error":"คิวเต็ม ลองใหม่อีก 1 นาที","code":"queue_full","rule":"G6","retry_after":60}
+
+       at ..\helpers\api.ts:134
+
+      132 |     }
+      133 |     const r = await submitApi(ctx, chunk);
+    > 134 |     if (r.status !== 201) throw new Error(`seed batch → ${r.status} ${JSON.stringify(r.body)}`);
+          |                                 ^
+      135 |   }
+      136 | }
+      137 |
+        at seed (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\helpers\api.ts:134:33)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\results-page.spec.ts:11:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\results-page-TC-UI-1-resul-88bba-first-and-filters-by-status\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="retry.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="2" failures="0" skipped="0" time="18.043" errors="0">
+<testcase name="TC-G5-1 G5 V10 mix in one batch: fail2 → OK/3 · poison → ERROR/3 · plain → OK/1" classname="retry.spec.ts" time="11.181">
+</testcase>
+<testcase name="TC-G5-2 resubmit urgent ERROR item keeps urgent flag · new batch · own unit only" classname="retry.spec.ts" time="6.862">
+</testcase>
+</testsuite>
+<testsuite name="retry-stub.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="1" failures="0" skipped="0" time="191.246" errors="0">
+<testcase name="TC-G5-3 G5 stream broken · bad JSON · 58 s OK · 62 s timeout via stub upstream" classname="retry-stub.spec.ts" time="191.246">
+</testcase>
+</testsuite>
+<testsuite name="rules.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="20" failures="5" skipped="0" time="71.749" errors="0">
+<testcase name="TC-R1-1 R1 money below line 74 → WARN" classname="rules.spec.ts" time="3.942">
+</testcase>
+<testcase name="TC-R1-3 R1 above line 76 → ALERT" classname="rules.spec.ts" time="3.882">
+</testcase>
+<testcase name="TC-R1-4 R1 CANCEL at 75 → ALERT" classname="rules.spec.ts" time="3.052">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\error-context.md]]
+]]>
+</system-out>
+<failure message="data-status of &quot;[[CANCEL:75:120]] cancel fee?&quot;" type="expect.toBe">
+<![CDATA[  rules.spec.ts:52:3 › TC-R1-4 R1 CANCEL at 75 → ALERT ─────────────────────────────────────────────
+
+    Error: data-status of "[[CANCEL:75:120]] cancel fee?"
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "ALERT"
+    Received: "WARN"
+
+      41 |     const row = data.find((r) => r.item === String(i + 1));
+      42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();
+    > 43 |     expect(row!.status, `data-status of "${lines[i]}"`).toBe(expected[i]);
+         |                                                         ^
+      44 |     expect(row!.originalStatus, `data-original-status of "${lines[i]}"`).toBe(expected[i]);
+      45 |     expect(row!.attempts).toBe('1');
+      46 |     expect(row!.unit).toBe('U1');
+        at submitAndCheck (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:43:57)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:53:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\rules-TC-R1-4-R1-CANCEL-at-75-→-ALERT\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="TC-R1-5 R1 PAYMENT at 75 → ALERT" classname="rules.spec.ts" time="3.092">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\error-context.md]]
+]]>
+</system-out>
+<failure message="data-status of &quot;[[PAYMENT:75:120]] card declined&quot;" type="expect.toBe">
+<![CDATA[  rules.spec.ts:52:3 › TC-R1-5 R1 PAYMENT at 75 → ALERT ────────────────────────────────────────────
+
+    Error: data-status of "[[PAYMENT:75:120]] card declined"
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "ALERT"
+    Received: "WARN"
+
+      41 |     const row = data.find((r) => r.item === String(i + 1));
+      42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();
+    > 43 |     expect(row!.status, `data-status of "${lines[i]}"`).toBe(expected[i]);
+         |                                                         ^
+      44 |     expect(row!.originalStatus, `data-original-status of "${lines[i]}"`).toBe(expected[i]);
+      45 |     expect(row!.attempts).toBe('1');
+      46 |     expect(row!.unit).toBe('U1');
+        at submitAndCheck (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:43:57)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:53:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\rules-TC-R1-5-R1-PAYMENT-at-75-→-ALERT\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="TC-R1-6 R1 CANCEL 74 and PAYMENT 74 → WARN" classname="rules.spec.ts" time="5.943">
+</testcase>
+<testcase name="TC-R2-1 R2 other category below line 59 → WARN" classname="rules.spec.ts" time="3.95">
+</testcase>
+<testcase name="TC-R2-2 R2 at line 60 → OK" classname="rules.spec.ts" time="3.958">
+</testcase>
+<testcase name="TC-R2-3 R2 above line 61 → OK" classname="rules.spec.ts" time="3.947">
+</testcase>
+<testcase name="TC-R3-1 R3 reply below line 19 → WARN" classname="rules.spec.ts" time="2.857">
+</testcase>
+<testcase name="TC-R3-2 R3 reply at line 20 → OK" classname="rules.spec.ts" time="2.848">
+</testcase>
+<testcase name="TC-R3-3 R3 reply above line 21 → OK" classname="rules.spec.ts" time="2.848">
+</testcase>
+<testcase name="TC-R4-1 R4 L=4 help → INVALID" classname="rules.spec.ts" time="3.903">
+</testcase>
+<testcase name="TC-R4-2 R4 L=5 helps → OK" classname="rules.spec.ts" time="3.132">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R4-2-R4-L-5-helps-→-OK\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R4-2-R4-L-5-helps-→-OK\error-context.md]]
+]]>
+</system-out>
+<failure message="data-status of &quot;helps&quot;" type="expect.toBe">
+<![CDATA[  rules.spec.ts:52:3 › TC-R4-2 R4 L=5 helps → OK ───────────────────────────────────────────────────
+
+    Error: data-status of "helps"
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "OK"
+    Received: "INVALID"
+
+      41 |     const row = data.find((r) => r.item === String(i + 1));
+      42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();
+    > 43 |     expect(row!.status, `data-status of "${lines[i]}"`).toBe(expected[i]);
+         |                                                         ^
+      44 |     expect(row!.originalStatus, `data-original-status of "${lines[i]}"`).toBe(expected[i]);
+      45 |     expect(row!.attempts).toBe('1');
+      46 |     expect(row!.unit).toBe('U1');
+        at submitAndCheck (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:43:57)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:53:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\rules-TC-R4-2-R4-L-5-helps-→-OK\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\rules-TC-R4-2-R4-L-5-helps-→-OK\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="TC-R4-3 R4 L=6 help!! → OK" classname="rules.spec.ts" time="3.937">
+</testcase>
+<testcase name="TC-R4-5 R4 trims spaces and ignores prefix in L" classname="rules.spec.ts" time="3.09">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\error-context.md]]
+]]>
+</system-out>
+<failure message="data-status of &quot;[[REFUND:90:120]]  helps &quot;" type="expect.toBe">
+<![CDATA[  rules.spec.ts:52:3 › TC-R4-5 R4 trims spaces and ignores prefix in L ─────────────────────────────
+
+    Error: data-status of "[[REFUND:90:120]]  helps "
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "ALERT"
+    Received: "INVALID"
+
+      41 |     const row = data.find((r) => r.item === String(i + 1));
+      42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();
+    > 43 |     expect(row!.status, `data-status of "${lines[i]}"`).toBe(expected[i]);
+         |                                                         ^
+      44 |     expect(row!.originalStatus, `data-original-status of "${lines[i]}"`).toBe(expected[i]);
+      45 |     expect(row!.attempts).toBe('1');
+      46 |     expect(row!.unit).toBe('U1');
+        at submitAndCheck (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:43:57)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:53:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\rules-TC-R4-5-R4-trims-spaces-and-ignores-prefix-in-L\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="TC-PRI-1 G7 R1+R3 → ALERT" classname="rules.spec.ts" time="2.859">
+</testcase>
+<testcase name="TC-PRI-2 G7 R1+R4 → INVALID" classname="rules.spec.ts" time="3.826">
+</testcase>
+<testcase name="TC-PRI-3 G7 R2+R3 → WARN and R4+R3 → INVALID" classname="rules.spec.ts" time="2.847">
+</testcase>
+<testcase name="TC-R1-2 R1 at line 75 → ALERT and answer conversion" classname="rules.spec.ts" time="3.07">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\.work\results-bughunt\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\error-context.md]]
+]]>
+</system-out>
+<failure message="data-status of &quot;[[REFUND:75:120]] refund please&quot;" type="expect.toBe">
+<![CDATA[  rules.spec.ts:57:1 › TC-R1-2 R1 at line 75 → ALERT and answer conversion ─────────────────────────
+
+    Error: data-status of "[[REFUND:75:120]] refund please"
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "ALERT"
+    Received: "WARN"
+
+      41 |     const row = data.find((r) => r.item === String(i + 1));
+      42 |     expect(row, `row data-item=${i + 1}`).toBeTruthy();
+    > 43 |     expect(row!.status, `data-status of "${lines[i]}"`).toBe(expected[i]);
+         |                                                         ^
+      44 |     expect(row!.originalStatus, `data-original-status of "${lines[i]}"`).toBe(expected[i]);
+      45 |     expect(row!.attempts).toBe('1');
+      46 |     expect(row!.unit).toBe('U1');
+        at submitAndCheck (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:43:57)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-b\hw\test\e2e\specs\rules.spec.ts:58:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\.work\results-bughunt\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\results-bughunt\rules-TC-R1-2-R1-at-line-75-→-ALERT-and-answer-conversion\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="TC-R4-4 R4 category outside the 11 → INVALID" classname="rules.spec.ts" time="4.766">
+</testcase>
+</testsuite>
+<testsuite name="sse.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="1" failures="0" skipped="0" time="3.888" errors="0">
+<testcase name="TC-SSE-1 reply-draft streams chunk by chunk with data-ttft-ms" classname="sse.spec.ts" time="3.888">
+<properties>
+<property name="lens" value="[[10,&quot;PROCESSING&quot;],[20,&quot;PROCESSING&quot;],[30,&quot;PROCESSING&quot;],[40,&quot;PROCESSING&quot;],[50,&quot;PROCESSING&quot;],[60,&quot;PROCESSING&quot;],[70,&quot;PROCESSING&quot;],[80,&quot;PROCESSING&quot;],[90,&quot;PROCESSING&quot;],[100,&quot;PROCESSING&quot;],[110,&quot;PROCESSING&quot;],[120,&quot;PROCESSING&quot;]]">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="submit-validation.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="9" failures="0" skipped="0" time="19.191" errors="0">
+<testcase name="TC-G1-1 G1 empty batch (0) and 31 items are rejected" classname="submit-validation.spec.ts" time="1.262">
+</testcase>
+<testcase name="TC-G1-2 G1 29 and 30 items are accepted" classname="submit-validation.spec.ts" time="1.908">
+</testcase>
+<testcase name="TC-G2-1 G2 lengths 1 · 2 · 499 · 500 are accepted (prefix not counted)" classname="submit-validation.spec.ts" time="4.092">
+</testcase>
+<testcase name="TC-G2-2 G2 501 characters reject the whole batch" classname="submit-validation.spec.ts" time="1.119">
+</testcase>
+<testcase name="TC-G2-3 G2 zero-length lines rejected · trailing newline ignored" classname="submit-validation.spec.ts" time="2.636">
+</testcase>
+<testcase name="TC-G2-4 G2 counts Unicode code points (Thai · emoji)" classname="submit-validation.spec.ts" time="2.49">
+</testcase>
+<testcase name="TC-G3-1 G3 urgent batch of 4 is accepted" classname="submit-validation.spec.ts" time="1.846">
+</testcase>
+<testcase name="TC-G3-2 G3 urgent batch of 5 is accepted" classname="submit-validation.spec.ts" time="1.827">
+</testcase>
+<testcase name="TC-G3-3 G3 urgent batch of 6 rejected · same 6 as normal accepted" classname="submit-validation.spec.ts" time="2.011">
+</testcase>
+</testsuite>
+<testsuite name="system.spec.ts" timestamp="2026-12-18T10:41:24.737Z" hostname="" tests="3" failures="0" skipped="0" time="41.108" errors="0">
+<testcase name="TC-SYS-1 two upstreams share load · request id and upstream match nginx log · 30 items within 60 s" classname="system.spec.ts" time="9.374">
+</testcase>
+<testcase name="TC-SYS-3 health · both test APIs need the key · NGINX key · key not in browser bundle" classname="system.spec.ts" time="5.653">
+</testcase>
+<testcase name="TC-SYS-2 failover: mock-ai-1 stopped → 20 items, none ERROR (V16)" classname="system.spec.ts" time="26.081">
+</testcase>
+</testsuite>
+</testsuites>

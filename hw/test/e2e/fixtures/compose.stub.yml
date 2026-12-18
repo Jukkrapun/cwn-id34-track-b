@@ -1,0 +1,14 @@
+# Test-only override: adds the stub upstream used by TC-G5-3 and TC-SYS-4.
+services:
+  stub-ai:
+    image: node:24-bookworm-slim
+    command: ["node", "/stub/stub-ai.mjs"]
+    environment:
+      PORT: "8090"
+    volumes:
+      - ../test/e2e/fixtures:/stub:ro
+    deploy:
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: 128M
