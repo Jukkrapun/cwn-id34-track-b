@@ -1,0 +1,19 @@
+{
+  "tag": "hw-34b-cy2t4i",
+  "status": "done",
+  "step": 1000,
+  "max_steps": 1000,
+  "epoch": 2.0,
+  "train_loss": 0.3706453528771034,
+  "val": {
+    "epoch": 2.0,
+    "step": 1000,
+    "val_loss": 0.4549232740197938,
+    "val_metric": 0.999,
+    "acc_intent_approx": 100.0,
+    "seconds": 173.0
+  },
+  "elapsed_s": 2396.4,
+  "budget_s": 3300.0,
+  "ts_utc": "2026-12-19T09:51:24.256Z"
+}

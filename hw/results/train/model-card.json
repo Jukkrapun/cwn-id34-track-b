@@ -1,0 +1,42 @@
+{
+  "tag": "hw-34b-cy2t4i",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "train_seconds": 2372.3,
+  "best_epoch": 2.0,
+  "selected_checkpoint": "epoch-2",
+  "files": [
+    {
+      "name": "adapter.tar.gz",
+      "sha256": "c5cb984ac606c3f3c26f3d90c583da17ee724724361299687fd68759471b129e",
+      "bytes": 122339671
+    }
+  ],
+  "adapter_files": [
+    {
+      "name": "adapter/README.md",
+      "sha256": "ef3bd701fb4b4be36749ecac8064a7bfb221442baa2cc593eb2cf34981a25d87",
+      "bytes": 5208
+    },
+    {
+      "name": "adapter/adapter_config.json",
+      "sha256": "4d275918c9e51eb47fb652d776ea5c459019fcd363f792cc810e635223603609",
+      "bytes": 1207
+    },
+    {
+      "name": "adapter/adapter_model.safetensors",
+      "sha256": "681f2b7cbe91fffb2594c5b46b48ad03c7c5ab40c14f08d79675de2f98f562f3",
+      "bytes": 132187888
+    }
+  ],
+  "method": "qlora",
+  "lora_rank": 16,
+  "adapter_name": "trained",
+  "seed": 200011650,
+  "val_loss": 0.454923,
+  "val_metric": 0.999,
+  "val_metric_name": "macro_f1_category on validation (greedy, first 40 new tokens)",
+  "prompt_sha256": "91f70ed16d04da42176610a3b64877dac6dde161a97a72a4a6d00774619b9294",
+  "serve": "vllm serve Qwen/Qwen3-4B-Instruct-2507 --enable-lora --max-lora-rank 16 --lora-modules trained=~/hw/results/train/weights/adapter",
+  "wall_seconds": 2396.4,
+  "finished_utc": "2026-12-19T09:51:24.255Z"
+}

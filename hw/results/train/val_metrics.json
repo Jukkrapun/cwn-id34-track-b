@@ -1,0 +1,175 @@
+{
+  "tag": "hw-34b-cy2t4i",
+  "file": "/root/hw/results/train/val_predictions.jsonl",
+  "formula": "โจทย์หัวข้อ 6 · null หรือหมวดนอก 11 หมวด = ผิด (FN · ไม่เป็น FP)",
+  "models": {
+    "baseline": {
+      "M": 800,
+      "macro_f1_category": 0.891,
+      "acc_intent": 81.3,
+      "json_valid_pct": 100.0,
+      "per_category": {
+        "ACCOUNT": {
+          "tp": 162,
+          "fp": 2,
+          "fn": 1,
+          "f1": 0.9908
+        },
+        "CANCEL": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 17,
+          "f1": 0.6222
+        },
+        "CONTACT": {
+          "tp": 61,
+          "fp": 6,
+          "fn": 0,
+          "f1": 0.9531
+        },
+        "DELIVERY": {
+          "tp": 40,
+          "fp": 3,
+          "fn": 26,
+          "f1": 0.7339
+        },
+        "FEEDBACK": {
+          "tp": 54,
+          "fp": 7,
+          "fn": 13,
+          "f1": 0.8438
+        },
+        "INVOICE": {
+          "tp": 51,
+          "fp": 0,
+          "fn": 1,
+          "f1": 0.9903
+        },
+        "ORDER": {
+          "tp": 127,
+          "fp": 18,
+          "fn": 6,
+          "f1": 0.9137
+        },
+        "PAYMENT": {
+          "tp": 48,
+          "fp": 4,
+          "fn": 0,
+          "f1": 0.96
+        },
+        "REFUND": {
+          "tp": 82,
+          "fp": 21,
+          "fn": 3,
+          "f1": 0.8723
+        },
+        "SHIPPING": {
+          "tp": 59,
+          "fp": 8,
+          "fn": 2,
+          "f1": 0.9219
+        },
+        "SUBSCRIPTION": {
+          "tp": 33,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        }
+      },
+      "macro_f1_unrounded": 0.8910948742581905,
+      "lines": 800,
+      "duplicate_ids": 0,
+      "errors": {},
+      "x_upstream": {
+        "127.0.0.1:8002": 401,
+        "127.0.0.1:8001": 399
+      },
+      "mean_conf_pct": 98.0
+    },
+    "trained": {
+      "M": 800,
+      "macro_f1_category": 0.999,
+      "acc_intent": 99.9,
+      "json_valid_pct": 100.0,
+      "per_category": {
+        "ACCOUNT": {
+          "tp": 163,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "CANCEL": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "CONTACT": {
+          "tp": 61,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "DELIVERY": {
+          "tp": 65,
+          "fp": 0,
+          "fn": 1,
+          "f1": 0.9924
+        },
+        "FEEDBACK": {
+          "tp": 67,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "INVOICE": {
+          "tp": 52,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "ORDER": {
+          "tp": 133,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "PAYMENT": {
+          "tp": 48,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "REFUND": {
+          "tp": 85,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "SHIPPING": {
+          "tp": 61,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.9919
+        },
+        "SUBSCRIPTION": {
+          "tp": 33,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        }
+      },
+      "macro_f1_unrounded": 0.9985669391739026,
+      "lines": 800,
+      "duplicate_ids": 0,
+      "errors": {},
+      "x_upstream": {
+        "127.0.0.1:8001": 399,
+        "127.0.0.1:8002": 401
+      },
+      "mean_conf_pct": 99.0
+    }
+  },
+  "computed_utc": "2026-12-19T09:59:33.431Z",
+  "delta_macro_f1": 0.1075
+}

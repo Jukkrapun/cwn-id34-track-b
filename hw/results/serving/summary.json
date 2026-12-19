@@ -1,0 +1,480 @@
+{
+  "tag": "hw-34b-cy2t4i",
+  "slo": {
+    "ttft_p95_ms_max": 2000,
+    "speed_p5_tps_min": 15.0,
+    "error_rate_pct_max_exclusive": 1.0
+  },
+  "definition": "นับ t_start ใน [level_start+10s, level_start+70s) · nearest-rank · ความจุใช้ run 1",
+  "c1": {
+    "capacity": 2,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-19T10:06:58.391Z",
+        "requests": 57,
+        "ok": 57,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 0.95,
+        "ttft_p95_ms": 67,
+        "speed_p5_tps": 82.789,
+        "tokens_per_s": 76.3,
+        "pass": true,
+        "sent_total": 67,
+        "x_upstream": {
+          "127.0.0.1:8001": 57
+        }
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-19T10:08:15.017Z",
+        "requests": 60,
+        "ok": 60,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 1.0,
+        "ttft_p95_ms": 1202,
+        "speed_p5_tps": 82.816,
+        "tokens_per_s": 79.25,
+        "pass": true,
+        "sent_total": 71,
+        "x_upstream": {
+          "127.0.0.1:8001": 60
+        }
+      },
+      {
+        "n": 4,
+        "run": 1,
+        "level_start": "2026-12-19T10:09:32.615Z",
+        "requests": 61,
+        "ok": 61,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 1.0167,
+        "ttft_p95_ms": 3204,
+        "speed_p5_tps": 82.84,
+        "tokens_per_s": 78.967,
+        "pass": false,
+        "sent_total": 74,
+        "x_upstream": {
+          "127.0.0.1:8001": 61
+        }
+      },
+      {
+        "n": 8,
+        "run": 1,
+        "level_start": "2026-12-19T10:10:52.048Z",
+        "requests": 60,
+        "ok": 60,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 1.0,
+        "ttft_p95_ms": 7311,
+        "speed_p5_tps": 82.867,
+        "tokens_per_s": 78.033,
+        "pass": false,
+        "sent_total": 77,
+        "x_upstream": {
+          "127.0.0.1:8001": 60
+        }
+      }
+    ]
+  },
+  "c2": {
+    "capacity": 256,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-19T10:13:07.710Z",
+        "requests": 61,
+        "ok": 61,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 1.0167,
+        "ttft_p95_ms": 30,
+        "speed_p5_tps": 82.7,
+        "tokens_per_s": 81.117,
+        "pass": true,
+        "sent_total": 72,
+        "x_upstream": {
+          "127.0.0.1:8001": 61
+        }
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-19T10:14:24.123Z",
+        "requests": 122,
+        "ok": 122,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 2.0333,
+        "ttft_p95_ms": 40,
+        "speed_p5_tps": 83.563,
+        "tokens_per_s": 162.383,
+        "pass": true,
+        "sent_total": 144,
+        "x_upstream": {
+          "127.0.0.1:8001": 122
+        }
+      },
+      {
+        "n": 4,
+        "run": 1,
+        "level_start": "2026-12-19T10:15:40.537Z",
+        "requests": 244,
+        "ok": 244,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 4.0667,
+        "ttft_p95_ms": 47,
+        "speed_p5_tps": 83.608,
+        "tokens_per_s": 325.4,
+        "pass": true,
+        "sent_total": 288,
+        "x_upstream": {
+          "127.0.0.1:8001": 244
+        }
+      },
+      {
+        "n": 8,
+        "run": 1,
+        "level_start": "2026-12-19T10:16:56.779Z",
+        "requests": 480,
+        "ok": 480,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 8.0,
+        "ttft_p95_ms": 48,
+        "speed_p5_tps": 82.34,
+        "tokens_per_s": 641.883,
+        "pass": true,
+        "sent_total": 568,
+        "x_upstream": {
+          "127.0.0.1:8001": 480
+        }
+      },
+      {
+        "n": 16,
+        "run": 1,
+        "level_start": "2026-12-19T10:18:13.258Z",
+        "requests": 919,
+        "ok": 919,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 15.3167,
+        "ttft_p95_ms": 56,
+        "speed_p5_tps": 78.292,
+        "tokens_per_s": 1230.783,
+        "pass": true,
+        "sent_total": 1079,
+        "x_upstream": {
+          "127.0.0.1:8001": 919
+        }
+      },
+      {
+        "n": 32,
+        "run": 1,
+        "level_start": "2026-12-19T10:19:30.201Z",
+        "requests": 1618,
+        "ok": 1618,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 26.9667,
+        "ttft_p95_ms": 73,
+        "speed_p5_tps": 69.063,
+        "tokens_per_s": 2170.767,
+        "pass": true,
+        "sent_total": 1906,
+        "x_upstream": {
+          "127.0.0.1:8001": 1618
+        }
+      },
+      {
+        "n": 64,
+        "run": 1,
+        "level_start": "2026-12-19T10:20:47.282Z",
+        "requests": 2617,
+        "ok": 2617,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 43.6167,
+        "ttft_p95_ms": 112,
+        "speed_p5_tps": 56.034,
+        "tokens_per_s": 3511.283,
+        "pass": true,
+        "sent_total": 3108,
+        "x_upstream": {
+          "127.0.0.1:8001": 2617
+        }
+      },
+      {
+        "n": 128,
+        "run": 1,
+        "level_start": "2026-12-19T10:22:04.687Z",
+        "requests": 3510,
+        "ok": 3510,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 58.5,
+        "ttft_p95_ms": 179,
+        "speed_p5_tps": 36.302,
+        "tokens_per_s": 4694.117,
+        "pass": true,
+        "sent_total": 4192,
+        "x_upstream": {
+          "127.0.0.1:8001": 3510
+        }
+      },
+      {
+        "n": 256,
+        "run": 1,
+        "level_start": "2026-12-19T10:23:22.800Z",
+        "requests": 4288,
+        "ok": 4288,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 71.4667,
+        "ttft_p95_ms": 757,
+        "speed_p5_tps": 23.476,
+        "tokens_per_s": 5741.667,
+        "pass": true,
+        "sent_total": 5166,
+        "x_upstream": {
+          "127.0.0.1:8001": 4288
+        }
+      },
+      {
+        "n": 512,
+        "run": 1,
+        "level_start": "2026-12-19T10:24:41.642Z",
+        "requests": 3617,
+        "ok": 3617,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 60.2833,
+        "ttft_p95_ms": 4653,
+        "speed_p5_tps": 18.396,
+        "tokens_per_s": 4843.05,
+        "pass": false,
+        "sent_total": 4684,
+        "x_upstream": {
+          "127.0.0.1:8001": 3617
+        }
+      }
+    ]
+  },
+  "c3": {
+    "capacity": 512,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-19T10:26:58.677Z",
+        "requests": 61,
+        "ok": 61,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 1.0167,
+        "ttft_p95_ms": 27,
+        "speed_p5_tps": 82.653,
+        "tokens_per_s": 81.133,
+        "pass": true,
+        "sent_total": 72,
+        "x_upstream": {
+          "127.0.0.1:8001": 30,
+          "127.0.0.1:8002": 31
+        }
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-19T10:28:15.879Z",
+        "requests": 122,
+        "ok": 122,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 2.0333,
+        "ttft_p95_ms": 41,
+        "speed_p5_tps": 82.529,
+        "tokens_per_s": 162.167,
+        "pass": true,
+        "sent_total": 144,
+        "x_upstream": {
+          "127.0.0.1:8001": 58,
+          "127.0.0.1:8002": 64
+        }
+      },
+      {
+        "n": 4,
+        "run": 1,
+        "level_start": "2026-12-19T10:29:33.360Z",
+        "requests": 244,
+        "ok": 244,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 4.0667,
+        "ttft_p95_ms": 46,
+        "speed_p5_tps": 83.004,
+        "tokens_per_s": 325.45,
+        "pass": true,
+        "sent_total": 288,
+        "x_upstream": {
+          "127.0.0.1:8001": 125,
+          "127.0.0.1:8002": 119
+        }
+      },
+      {
+        "n": 8,
+        "run": 1,
+        "level_start": "2026-12-19T10:30:50.834Z",
+        "requests": 489,
+        "ok": 489,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 8.15,
+        "ttft_p95_ms": 46,
+        "speed_p5_tps": 83.781,
+        "tokens_per_s": 653.483,
+        "pass": true,
+        "sent_total": 577,
+        "x_upstream": {
+          "127.0.0.1:8001": 244,
+          "127.0.0.1:8002": 245
+        }
+      },
+      {
+        "n": 16,
+        "run": 1,
+        "level_start": "2026-12-19T10:32:08.380Z",
+        "requests": 959,
+        "ok": 959,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 15.9833,
+        "ttft_p95_ms": 47,
+        "speed_p5_tps": 82.579,
+        "tokens_per_s": 1286.167,
+        "pass": true,
+        "sent_total": 1133,
+        "x_upstream": {
+          "127.0.0.1:8001": 480,
+          "127.0.0.1:8002": 479
+        }
+      },
+      {
+        "n": 32,
+        "run": 1,
+        "level_start": "2026-12-19T10:33:26.071Z",
+        "requests": 1835,
+        "ok": 1835,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 30.5833,
+        "ttft_p95_ms": 51,
+        "speed_p5_tps": 78.324,
+        "tokens_per_s": 2457.5,
+        "pass": true,
+        "sent_total": 2158,
+        "x_upstream": {
+          "127.0.0.1:8001": 915,
+          "127.0.0.1:8002": 920
+        }
+      },
+      {
+        "n": 64,
+        "run": 1,
+        "level_start": "2026-12-19T10:34:44.147Z",
+        "requests": 3224,
+        "ok": 3224,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 53.7333,
+        "ttft_p95_ms": 68,
+        "speed_p5_tps": 68.744,
+        "tokens_per_s": 4326.767,
+        "pass": true,
+        "sent_total": 3800,
+        "x_upstream": {
+          "127.0.0.1:8001": 1615,
+          "127.0.0.1:8002": 1609
+        }
+      },
+      {
+        "n": 128,
+        "run": 1,
+        "level_start": "2026-12-19T10:36:02.540Z",
+        "requests": 5254,
+        "ok": 5254,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 87.5667,
+        "ttft_p95_ms": 105,
+        "speed_p5_tps": 55.93,
+        "tokens_per_s": 7040.733,
+        "pass": true,
+        "sent_total": 6224,
+        "x_upstream": {
+          "127.0.0.1:8001": 2615,
+          "127.0.0.1:8002": 2639
+        }
+      },
+      {
+        "n": 256,
+        "run": 1,
+        "level_start": "2026-12-19T10:37:21.535Z",
+        "requests": 6981,
+        "ok": 6981,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 116.35,
+        "ttft_p95_ms": 176,
+        "speed_p5_tps": 36.51,
+        "tokens_per_s": 9351.5,
+        "pass": true,
+        "sent_total": 8400,
+        "x_upstream": {
+          "127.0.0.1:8001": 3466,
+          "127.0.0.1:8002": 3515
+        }
+      },
+      {
+        "n": 512,
+        "run": 1,
+        "level_start": "2026-12-19T10:38:41.471Z",
+        "requests": 8628,
+        "ok": 8628,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 143.8,
+        "ttft_p95_ms": 727,
+        "speed_p5_tps": 22.861,
+        "tokens_per_s": 11552.767,
+        "pass": true,
+        "sent_total": 10379,
+        "x_upstream": {
+          "127.0.0.1:8001": 4282,
+          "127.0.0.1:8002": 4346
+        }
+      }
+    ]
+  },
+  "failover": {
+    "n_users": 256,
+    "run": 1,
+    "requests_0_30": 3442,
+    "requests_30_40": 950,
+    "requests_40_90": 2890,
+    "errors_0_30": 0,
+    "errors_30_40": 120,
+    "errors_40_90": 0,
+    "stream_broken_0_30": 0,
+    "stream_broken_30_40": 120,
+    "stream_broken_40_90": 0,
+    "pass": true
+  }
+}

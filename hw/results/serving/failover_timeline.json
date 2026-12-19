@@ -1,0 +1,878 @@
+{
+  "tag": "hw-34b-cy2t4i",
+  "t0_utc": "2026-12-19T10:41:29.192Z",
+  "stop_utc": "2026-12-19T10:41:59.192Z",
+  "restart_utc": null,
+  "stopped_upstreams": [
+    "127.0.0.1:8002"
+  ],
+  "n_users": 256,
+  "run": 1,
+  "model": "trained",
+  "protocol": {
+    "duration_s": 90,
+    "stop_at_s": 30,
+    "recover_window_s": 10
+  },
+  "stop_cmd": "bash /root/cwn/hw/app/ai/serve/cluster.sh kill-gpu1",
+  "stop_returncode": 0,
+  "stop_done_utc": "2026-12-19T10:41:59.881Z",
+  "restart_cmd": null,
+  "result": {
+    "requests_0_30": 3442,
+    "requests_30_40": 950,
+    "requests_40_90": 2890,
+    "errors_0_30": 0,
+    "errors_30_40": 120,
+    "errors_40_90": 0,
+    "stream_broken_0_30": 0,
+    "stream_broken_30_40": 120,
+    "stream_broken_40_90": 0,
+    "pass": true
+  },
+  "per_second": [
+    {
+      "second": 0,
+      "started": 256,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 128,
+        "127.0.0.1:8002": 128
+      }
+    },
+    {
+      "second": 1,
+      "started": 137,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 74,
+        "127.0.0.1:8002": 63
+      }
+    },
+    {
+      "second": 2,
+      "started": 119,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 54,
+        "127.0.0.1:8002": 65
+      }
+    },
+    {
+      "second": 3,
+      "started": 140,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 77,
+        "127.0.0.1:8002": 63
+      }
+    },
+    {
+      "second": 4,
+      "started": 116,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 51,
+        "127.0.0.1:8002": 65
+      }
+    },
+    {
+      "second": 5,
+      "started": 154,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 85,
+        "127.0.0.1:8002": 69
+      }
+    },
+    {
+      "second": 6,
+      "started": 103,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 59,
+        "127.0.0.1:8001": 44
+      }
+    },
+    {
+      "second": 7,
+      "started": 128,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 72,
+        "127.0.0.1:8001": 56
+      }
+    },
+    {
+      "second": 8,
+      "started": 125,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 70,
+        "127.0.0.1:8002": 55
+      }
+    },
+    {
+      "second": 9,
+      "started": 111,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 47,
+        "127.0.0.1:8002": 64
+      }
+    },
+    {
+      "second": 10,
+      "started": 135,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 60,
+        "127.0.0.1:8001": 75
+      }
+    },
+    {
+      "second": 11,
+      "started": 88,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 50,
+        "127.0.0.1:8001": 38
+      }
+    },
+    {
+      "second": 12,
+      "started": 157,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 75,
+        "127.0.0.1:8001": 82
+      }
+    },
+    {
+      "second": 13,
+      "started": 76,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 41,
+        "127.0.0.1:8001": 35
+      }
+    },
+    {
+      "second": 14,
+      "started": 160,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 76,
+        "127.0.0.1:8001": 84
+      }
+    },
+    {
+      "second": 15,
+      "started": 72,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 35,
+        "127.0.0.1:8001": 37
+      }
+    },
+    {
+      "second": 16,
+      "started": 150,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 73,
+        "127.0.0.1:8001": 77
+      }
+    },
+    {
+      "second": 17,
+      "started": 104,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 56,
+        "127.0.0.1:8001": 48
+      }
+    },
+    {
+      "second": 18,
+      "started": 130,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 60,
+        "127.0.0.1:8001": 70
+      }
+    },
+    {
+      "second": 19,
+      "started": 106,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 57,
+        "127.0.0.1:8001": 49
+      }
+    },
+    {
+      "second": 20,
+      "started": 132,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 71,
+        "127.0.0.1:8002": 61
+      }
+    },
+    {
+      "second": 21,
+      "started": 103,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 48,
+        "127.0.0.1:8002": 55
+      }
+    },
+    {
+      "second": 22,
+      "started": 105,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 49,
+        "127.0.0.1:8002": 56
+      }
+    },
+    {
+      "second": 23,
+      "started": 127,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 66,
+        "127.0.0.1:8002": 61
+      }
+    },
+    {
+      "second": 24,
+      "started": 93,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 47,
+        "127.0.0.1:8001": 46
+      }
+    },
+    {
+      "second": 25,
+      "started": 131,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 60,
+        "127.0.0.1:8001": 71
+      }
+    },
+    {
+      "second": 26,
+      "started": 93,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8002": 50,
+        "127.0.0.1:8001": 43
+      }
+    },
+    {
+      "second": 27,
+      "started": 128,
+      "errors": 16,
+      "stream_broken": 16,
+      "x_upstream": {
+        "127.0.0.1:8002": 61,
+        "127.0.0.1:8001": 67
+      }
+    },
+    {
+      "second": 28,
+      "started": 108,
+      "errors": 57,
+      "stream_broken": 57,
+      "x_upstream": {
+        "127.0.0.1:8002": 58,
+        "127.0.0.1:8001": 50
+      }
+    },
+    {
+      "second": 29,
+      "started": 111,
+      "errors": 47,
+      "stream_broken": 47,
+      "x_upstream": {
+        "127.0.0.1:8002": 47,
+        "127.0.0.1:8001": 59,
+        "127.0.0.1:8002, 127.0.0.1:8001": 5
+      }
+    },
+    {
+      "second": 30,
+      "started": 158,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 155,
+        "127.0.0.1:8002, 127.0.0.1:8001": 3
+      }
+    },
+    {
+      "second": 31,
+      "started": 28,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 28
+      }
+    },
+    {
+      "second": 32,
+      "started": 24,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 24
+      }
+    },
+    {
+      "second": 33,
+      "started": 44,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 44
+      }
+    },
+    {
+      "second": 34,
+      "started": 142,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 142
+      }
+    },
+    {
+      "second": 35,
+      "started": 33,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 33
+      }
+    },
+    {
+      "second": 36,
+      "started": 28,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 28
+      }
+    },
+    {
+      "second": 37,
+      "started": 42,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 42
+      }
+    },
+    {
+      "second": 38,
+      "started": 163,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 163
+      }
+    },
+    {
+      "second": 39,
+      "started": 32,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 32
+      }
+    },
+    {
+      "second": 40,
+      "started": 25,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 25
+      }
+    },
+    {
+      "second": 41,
+      "started": 44,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 44
+      }
+    },
+    {
+      "second": 42,
+      "started": 57,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 57
+      }
+    },
+    {
+      "second": 43,
+      "started": 129,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 129
+      }
+    },
+    {
+      "second": 44,
+      "started": 26,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 26
+      }
+    },
+    {
+      "second": 45,
+      "started": 53,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 53
+      }
+    },
+    {
+      "second": 46,
+      "started": 58,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 58
+      }
+    },
+    {
+      "second": 47,
+      "started": 54,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 54
+      }
+    },
+    {
+      "second": 48,
+      "started": 83,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 83
+      }
+    },
+    {
+      "second": 49,
+      "started": 46,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 46
+      }
+    },
+    {
+      "second": 50,
+      "started": 52,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 52
+      }
+    },
+    {
+      "second": 51,
+      "started": 52,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 52
+      }
+    },
+    {
+      "second": 52,
+      "started": 76,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 76
+      }
+    },
+    {
+      "second": 53,
+      "started": 51,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 51
+      }
+    },
+    {
+      "second": 54,
+      "started": 53,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 53
+      }
+    },
+    {
+      "second": 55,
+      "started": 53,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 53
+      }
+    },
+    {
+      "second": 56,
+      "started": 51,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 51
+      }
+    },
+    {
+      "second": 57,
+      "started": 71,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 71
+      }
+    },
+    {
+      "second": 58,
+      "started": 44,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 44
+      }
+    },
+    {
+      "second": 59,
+      "started": 58,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 58
+      }
+    },
+    {
+      "second": 60,
+      "started": 58,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 57,
+        "127.0.0.1:8002, 127.0.0.1:8001": 1
+      }
+    },
+    {
+      "second": 61,
+      "started": 59,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 59
+      }
+    },
+    {
+      "second": 62,
+      "started": 57,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 57
+      }
+    },
+    {
+      "second": 63,
+      "started": 44,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 44
+      }
+    },
+    {
+      "second": 64,
+      "started": 73,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 73
+      }
+    },
+    {
+      "second": 65,
+      "started": 62,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 62
+      }
+    },
+    {
+      "second": 66,
+      "started": 51,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 51
+      }
+    },
+    {
+      "second": 67,
+      "started": 70,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 70
+      }
+    },
+    {
+      "second": 68,
+      "started": 64,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 64
+      }
+    },
+    {
+      "second": 69,
+      "started": 70,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 70
+      }
+    },
+    {
+      "second": 70,
+      "started": 53,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 53
+      }
+    },
+    {
+      "second": 71,
+      "started": 70,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 70
+      }
+    },
+    {
+      "second": 72,
+      "started": 55,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 55
+      }
+    },
+    {
+      "second": 73,
+      "started": 71,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 71
+      }
+    },
+    {
+      "second": 74,
+      "started": 50,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 50
+      }
+    },
+    {
+      "second": 75,
+      "started": 61,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 61
+      }
+    },
+    {
+      "second": 76,
+      "started": 57,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 57
+      }
+    },
+    {
+      "second": 77,
+      "started": 56,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 56
+      }
+    },
+    {
+      "second": 78,
+      "started": 58,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 58
+      }
+    },
+    {
+      "second": 79,
+      "started": 51,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 51
+      }
+    },
+    {
+      "second": 80,
+      "started": 60,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 60
+      }
+    },
+    {
+      "second": 81,
+      "started": 56,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 56
+      }
+    },
+    {
+      "second": 82,
+      "started": 63,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 63
+      }
+    },
+    {
+      "second": 83,
+      "started": 45,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 45
+      }
+    },
+    {
+      "second": 84,
+      "started": 59,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 59
+      }
+    },
+    {
+      "second": 85,
+      "started": 57,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 57
+      }
+    },
+    {
+      "second": 86,
+      "started": 64,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 64
+      }
+    },
+    {
+      "second": 87,
+      "started": 54,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 54
+      }
+    },
+    {
+      "second": 88,
+      "started": 50,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 50
+      }
+    },
+    {
+      "second": 89,
+      "started": 56,
+      "errors": 0,
+      "stream_broken": 0,
+      "x_upstream": {
+        "127.0.0.1:8001": 56
+      }
+    }
+  ]
+}
