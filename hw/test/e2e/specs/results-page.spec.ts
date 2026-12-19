@@ -19,13 +19,16 @@ test('TC-UI-1 results page shows 300 rows newest first and filters by status', a
   await expect(rowsL.first()).toContainText('row 10-');
   await expect(page.getByRole('link', { name: /next|ถัดไป|หน้า 2/i })).toHaveCount(0);
   // FR-24: a status filter (ALERT · WARN · all) must exist on /results
-  const filter = page.locator('main select, [data-testid*=filter], [role=radiogroup], [role=tablist]');
-  await expect(filter.first(), 'FR-24 status filter control on /results').toBeVisible({ timeout: 5000 });
-  const sel = page.locator('main select').first();
+  const sel = page.getByTestId('results-filter');
+  await expect(sel, 'FR-24 status filter control on /results').toBeVisible({ timeout: 5000 });
+  await expect(sel, 'default shows all').toHaveValue('ALL');
   await sel.selectOption({ label: 'ALERT' });
   await expect(page.locator('[data-testid=result-row]:visible')).toHaveCount(50);
+  expect(await rowsL.evaluateAll((els) => els.filter((e) => (e as HTMLElement).offsetParent !== null).every((e) => (e as HTMLElement).dataset.status === 'ALERT'))).toBe(true);
   await sel.selectOption({ label: 'WARN' });
   await expect(page.locator('[data-testid=result-row]:visible')).toHaveCount(50);
-  await sel.selectOption({ index: 0 });
+  expect(await rowsL.evaluateAll((els) => els.filter((e) => (e as HTMLElement).offsetParent !== null).every((e) => (e as HTMLElement).dataset.status === 'WARN'))).toBe(true);
+  await sel.selectOption('ALL');
   await expect(page.locator('[data-testid=result-row]:visible')).toHaveCount(300);
+  await page.waitForTimeout(800);
 });

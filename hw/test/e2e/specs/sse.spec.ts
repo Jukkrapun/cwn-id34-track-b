@@ -11,6 +11,8 @@ test('TC-SSE-1 reply-draft streams chunk by chunk with data-ttft-ms', async ({ p
   await page.goto(`/items/${id}`);
   const draft = page.getByTestId('reply-draft');
   await expect(draft).toHaveText('');
+  // keep the reply box on screen so the GIF shows the text streaming
+  await draft.evaluate((el) => el.scrollIntoView({ block: 'center' }));
   await page.evaluate(() => {
     const w = window as unknown as { __lens: Array<[number, string]> };
     w.__lens = [];
@@ -32,5 +34,5 @@ test('TC-SSE-1 reply-draft streams chunk by chunk with data-ttft-ms', async ({ p
   expect(ttft).toMatch(/^\d+$/);
   expect(Number(ttft)).toBeGreaterThan(0);
   await expect(page.getByTestId('item-status')).toHaveText('OK');
-  await page.waitForTimeout(1000);
+  await page.waitForTimeout(1500);
 });

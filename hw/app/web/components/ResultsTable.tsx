@@ -11,10 +11,16 @@ export const RESULTS_POLL_MS = 1000
 
 const FINAL = new Set(['OK', 'WARN', 'ALERT', 'INVALID', 'ERROR'])
 
+// FR-24: ตัวกรองสถานะฝั่งเบราว์เซอร์ · ค่าเริ่มต้นแสดงทั้งหมด
+const STATUS_FILTERS = ['ALL', 'ALERT', 'WARN'] as const
+type StatusFilter = (typeof STATUS_FILTERS)[number]
+
 export default function ResultsTable({ initial, canOverride }: { initial: ItemRow[]; canOverride: boolean }) {
   const [items, setItems] = useState<ItemRow[]>(initial)
   const [error, setError] = useState('')
   const [editing, setEditing] = useState<ItemRow | null>(null)
+  const [statusFilter, setStatusFilter] = useState<StatusFilter>('ALL')
+  const shown = statusFilter === 'ALL' ? items : items.filter((r) => r.status === statusFilter)
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
   const alive = useRef(true)
 
@@ -55,6 +61,20 @@ export default function ResultsTable({ initial, canOverride }: { initial: ItemRo
         ทั้งหมด {items.length} รายการ · อัปเดตอัตโนมัติทุก {RESULTS_POLL_MS / 1000} วินาที
         {error && <span className="error-inline"> · {error}</span>}
       </p>
+      <label className="muted">
+        กรองสถานะ{' '}
+        <select
+          data-testid="results-filter"
+          value={statusFilter}
+          onChange={(e) => setStatusFilter(e.target.value as StatusFilter)}
+        >
+          {STATUS_FILTERS.map((f) => (
+            <option key={f} value={f}>
+              {f === 'ALL' ? 'ทั้งหมด' : f}
+            </option>
+          ))}
+        </select>
+      </label>
       <table data-testid="results-table">
         <thead>
           <tr>
@@ -73,7 +93,7 @@ export default function ResultsTable({ initial, canOverride }: { initial: ItemRo
           </tr>
         </thead>
         <tbody>
-          {items.map((r) => (
+          {shown.map((r) => (
             <tr
               key={r.id}
               data-testid="result-row"

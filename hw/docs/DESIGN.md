@@ -540,7 +540,7 @@ VAST_INSTANCE_ID=
 |---|---|---|---|
 | เข้าสู่ระบบ | `/login` | ทุกคน | `login-username` · `login-password` · `login-submit` · `login-error` |
 | ส่งงาน | `/submit` | ผู้ส่งงาน | `submit-text` (textarea 1 บรรทัดต่อ 1 ข้อความ) · `submit-urgent` (checkbox) · `submit-send` · `submit-error` |
-| ผล | `/results` | ผู้ส่งงาน (หน่วยงานตัวเอง) · ผู้ตรวจทาน (ทุกหน่วยงาน) | `result-row` (1 แถวต่อ 1 รายการ) · ในแถวมีปุ่ม `override-open` (เฉพาะผู้ตรวจทาน) และลิงก์ไปหน้ารายละเอียด |
+| ผล | `/results` | ผู้ส่งงาน (หน่วยงานตัวเอง) · ผู้ตรวจทาน (ทุกหน่วยงาน) | `result-row` (1 แถวต่อ 1 รายการ) · `results-filter` (select: ทั้งหมด `ALERT` `WARN` · FR-24) · ในแถวมีปุ่ม `override-open` (เฉพาะผู้ตรวจทาน) และลิงก์ไปหน้ารายละเอียด |
 | แก้ผล | กล่องโต้ตอบบน `/results` และ `/items/<id>` | ผู้ตรวจทาน | `override-status` (select: `OK` `WARN` `ALERT` `INVALID`) · `override-reason` · `override-submit` · `override-error` |
 | รายละเอียดรายการ | `/items/<id>` | เหมือนหน้าผล | `reply-draft` (ข้อความคำตอบร่างที่เพิ่มขึ้นระหว่างสตรีม · มี `data-ttft-ms` จำนวนเต็ม) · ประวัติการแก้ผล |
 | รายงานรายวัน | `/report` | ผู้ตรวจทาน | `report-date` (input type=date) · `report-row` (1 แถวต่อ 1 หน่วยงาน) · `report-export-csv` |
