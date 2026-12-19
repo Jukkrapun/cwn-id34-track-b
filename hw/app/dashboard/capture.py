@@ -97,9 +97,9 @@ class Uploader:
 def capture_vast(page, a):
     """reload → เบลอ → ตรวจ → จับภาพ · คืน True เมื่อบันทึกภาพใหม่"""
     try:
-        page.reload(wait_until="domcontentloaded", timeout=30000)
+        page.reload(wait_until="domcontentloaded", timeout=8000)  # keep the 20 s cadence (K15 ±5 s)
         try:
-            page.wait_for_load_state("networkidle", timeout=10000)
+            page.wait_for_load_state("networkidle", timeout=3000)
         except Exception:  # noqa: BLE001  (หน้า SPA มี polling ตลอด)
             pass
         page.wait_for_timeout(a.vast_settle_ms)
@@ -131,7 +131,7 @@ def main():
     ap.add_argument("--dashboard-url", default="http://127.0.0.1:8770/")
     ap.add_argument("--storage-state", help="storage state ของ Playwright ที่ล็อกอิน Vast.ai แล้ว (นอก repository)")
     ap.add_argument("--vast-url", default="https://cloud.vast.ai/instances/")
-    ap.add_argument("--vast-settle-ms", type=int, default=2500)
+    ap.add_argument("--vast-settle-ms", type=int, default=1500)
     ap.add_argument("--no-vast", action="store_true", help="ไม่เปิด Vast.ai (ทดลองเท่านั้น)")
     ap.add_argument("--frames-dir", default=str(Path.home() / "hw-timelapse" / "frames"))
     ap.add_argument("--remote", help="user@host ของเครื่องที่เช่า")
