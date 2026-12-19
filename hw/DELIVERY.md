@@ -1,6 +1,6 @@
 # DELIVERY · SupportTriage (แทร็ก B ข้อ 5) · `hw-34b-cy2t4i`
 
-รายงานส่งมอบ (E3) · commit ที่ส่งตรวจ: `<hw_final_commit>` · Release: `<https://github.com/Jukkrapun/cwn-id34-track-b/releases/tag/hw-final>` (asset `adapter.tar.gz` sha256 `c5cb984ac606c3f3c26f3d90c583da17ee724724361299687fd68759471b129e` · 122,339,671 ไบต์ ตาม `results/train/model-card.json`)
+รายงานส่งมอบ (E3) · commit ที่ส่งตรวจ: เนื้อหา `457282b39e70bce9fe5e282d7ee4e3b76d94bf5f` (tag `hw-final` อยู่ที่ commit ถัดไปซึ่งเติมรหัสนี้ลงใน `submission.json` เท่านั้น) · Release: https://github.com/Jukkrapun/cwn-id34-track-b/releases/tag/hw-final (asset `adapter.tar.gz` sha256 `c5cb984ac606c3f3c26f3d90c583da17ee724724361299687fd68759471b129e` · 122,339,671 ไบต์ ตาม `results/train/model-card.json`)
 
 ## 1. สรุปผู้บริหาร
 
